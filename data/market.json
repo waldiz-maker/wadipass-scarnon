@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 18465,
+      "api_total": 18471,
       "items": [
         {
-          "title": "달과 6펜스 - 서머싯 몸",
-          "url": "https://blog.naver.com/dopapa_/224496161646",
-          "naver_url": "https://blog.naver.com/dopapa_/224496161646",
+          "title": "썬버드 소가죽 <b>야구</b>글러브 S500N 블랙 10.5인치 모델 선택 기준과 제품....",
+          "url": "https://lyricalspace.tistory.com/868",
+          "naver_url": "https://lyricalspace.tistory.com/868",
+          "pub_date": "20261129"
+        },
+        {
+          "title": "방과 후 아이 <b>야구</b> 취미를 고민하며 알아본 태그업 베이스볼, 경기....",
+          "url": "https://blog.naver.com/ircrft17076/224496431854",
+          "naver_url": "https://blog.naver.com/ircrft17076/224496431854",
+          "pub_date": "20261129"
+        },
+        {
+          "title": "카페 데이트가 익숙해졌다면 공을 주고받아볼까요? 임팩트 베이스....",
+          "url": "https://blog.naver.com/a654128/224496351549",
+          "naver_url": "https://blog.naver.com/a654128/224496351549",
           "pub_date": "20261128"
         },
         {
-          "title": "EP.03 <b>배트</b>링-링 빼면 <b>배트</b>가 빨라질까?",
-          "url": "https://blog.naver.com/baseball_value/224495752020",
-          "naver_url": "https://blog.naver.com/baseball_value/224495752020",
+          "title": "친구와 색다른 시간을 찾는다면 실내 <b>야구</b> 체험은 어떨까요? 임팩트....",
+          "url": "https://blog.naver.com/n573242/224496350016",
+          "naver_url": "https://blog.naver.com/n573242/224496350016",
           "pub_date": "20261128"
         },
         {
-          "title": "188cm 강호동 아들, <b>야구</b> 접고 골프채 잡더니 결국 전국대회서 일냈다",
-          "url": "https://blog.naver.com/morrow_day/224495713833",
-          "naver_url": "https://blog.naver.com/morrow_day/224495713833",
-          "pub_date": "20261128"
-        },
-        {
-          "title": "송파<b>야구</b>레슨 스윙 교정부터 타격 자세까지 전문적으로 배우는 방....",
-          "url": "https://blog.naver.com/080196/224495621024",
-          "naver_url": "https://blog.naver.com/080196/224495621024",
-          "pub_date": "20261128"
-        },
-        {
-          "title": "[주말 <b>야구</b> 함께해요] 청주·오창 '어깨동무 <b>야구</b>단', 2027 시즌 신입 ....",
-          "url": "https://blog.naver.com/rkdxhd123/224495605841",
-          "naver_url": "https://blog.naver.com/rkdxhd123/224495605841",
+          "title": "<b>야구</b>를 처음 해도 괜찮을까요? 임팩트 베이스볼에서 배우는 캐치볼,....",
+          "url": "https://blog.naver.com/contemporary_14078/224496349525",
+          "naver_url": "https://blog.naver.com/contemporary_14078/224496349525",
           "pub_date": "20261128"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1795864302,
+  "updated_at": 1795892100,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1795864302,
-  "shopping_updated_at": 1795864303,
-  "reference_updated_at": 1795864309
+  "trend_updated_at": 1795892100,
+  "shopping_updated_at": 1795892102,
+  "reference_updated_at": 1795892107
 }
