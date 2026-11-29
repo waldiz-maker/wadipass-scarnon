@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86633,
+      "api_total": 86634,
       "items": [
+        {
+          "title": "&quot;돈 때문에 <b>야구</b>하는 것 아니다&quot; 급여 전액 기부! 이런 선수를 봤나…보...",
+          "url": "http://www.osen.co.kr/article/G1112916712",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/109/0005646948",
+          "pub_date": "Mon, 30 Nov 2026 04:44:00 +0900"
+        },
         {
           "title": "[그때 그 광고]<b>야구</b>공 닮은 과자, 국민 간식이 되기까지",
           "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/24/0040",
@@ -527,12 +533,6 @@
           "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990003.html",
           "naver_url": "https://n.news.naver.com/mnews/article/448/0000654025?sid=102",
           "pub_date": "Sun, 29 Nov 2026 08:55:00 +0900"
-        },
-        {
-          "title": "'역시 MLB' 김하성, 2027년 예상 타율이 2할2푼대, 보장 연봉은 '무려' 6...",
-          "url": "https://www.maniareport.com/view.php?ud=2026112906202222591b55a0d56_19",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/425/0000215482",
-          "pub_date": "Sun, 29 Nov 2026 06:46:00 +0900"
         }
       ]
     },
@@ -582,7 +582,7 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 18478,
+      "api_total": 18479,
       "items": [
         {
           "title": "[생활체육 입문] <b>야구</b>·테니스·배드민턴·탁구 용품 BEST 10 — 4종목 ....",
@@ -618,7 +618,7 @@
     }
   ],
   "errors": {},
-  "updated_at": 1795969531,
+  "updated_at": 1795992365,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1795969531,
-  "shopping_updated_at": 1795969532,
-  "reference_updated_at": 1795969538
+  "trend_updated_at": 1795992365,
+  "shopping_updated_at": 1795992366,
+  "reference_updated_at": 1795992371
 }
