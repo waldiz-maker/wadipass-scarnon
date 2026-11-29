@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 18474,
+      "api_total": 18478,
       "items": [
         {
-          "title": "<b>야구</b> 글러브 오래 쓰는 법 4가지, 비싼 글러브 망치는 최악의 습관은....",
-          "url": "https://blog.naver.com/my_dugout/224497008094",
-          "naver_url": "https://blog.naver.com/my_dugout/224497008094",
+          "title": "[생활체육 입문] <b>야구</b>·테니스·배드민턴·탁구 용품 BEST 10 — 4종목 ....",
+          "url": "https://blog.naver.com/kbs7350/224497529331",
+          "naver_url": "https://blog.naver.com/kbs7350/224497529331",
+          "pub_date": "20261130"
+        },
+        {
+          "title": "[시흥실내<b>야구</b>연습장] 배팅, 티볼, 토스볼, 투수 연습까지 풀세팅! ....",
+          "url": "https://blog.naver.com/ohyha/224497376268",
+          "naver_url": "https://blog.naver.com/ohyha/224497376268",
           "pub_date": "20261129"
         },
         {
-          "title": "[청주·오창 <b>야구</b>단 모집] '어깨동무 <b>야구</b>단'에서 2027 시즌 함께할 신....",
-          "url": "https://blog.naver.com/rkdxhd123/224496673218",
-          "naver_url": "https://blog.naver.com/rkdxhd123/224496673218",
+          "title": "스톰 폭풍 <b>배트</b> 캡수리",
+          "url": "https://blog.naver.com/misterbaseball/224497187910",
+          "naver_url": "https://blog.naver.com/misterbaseball/224497187910",
           "pub_date": "20261129"
         },
         {
-          "title": "(엔터) <b>야구</b>글러브 인치 재는 법, 아이는 몇 인치가 맞을까",
-          "url": "https://blog.naver.com/golden_pado/224495580631",
-          "naver_url": "https://blog.naver.com/golden_pado/224495580631",
+          "title": "(엔터) <b>야구</b><b>배트</b> 고르는 법, 길이·드롭·공인 규정 확인",
+          "url": "https://blog.naver.com/golden_pado/224496099875",
+          "naver_url": "https://blog.naver.com/golden_pado/224496099875",
           "pub_date": "20261129"
         },
         {
-          "title": "경기 전 20구, 이렇게 치세요｜<b>사회인야구</b> 타격감 올리는 보성매직 ....",
-          "url": "https://blog.naver.com/kthss0000/224496595468",
-          "naver_url": "https://blog.naver.com/kthss0000/224496595468",
-          "pub_date": "20261129"
-        },
-        {
-          "title": "썬버드 소가죽 <b>야구</b>글러브 S500N 블랙 10.5인치 모델 선택 기준과 제품....",
-          "url": "https://lyricalspace.tistory.com/868",
-          "naver_url": "https://lyricalspace.tistory.com/868",
+          "title": "다이소 <b>야구</b>용품 내돈내산 리뷰! 입문자·유소년 가성비 꿀템 6종 총....",
+          "url": "https://blog.naver.com/my_dugout/224497085630",
+          "naver_url": "https://blog.naver.com/my_dugout/224497085630",
           "pub_date": "20261129"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1795936700,
+  "updated_at": 1795969531,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1795936700,
-  "shopping_updated_at": 1795936702,
-  "reference_updated_at": 1795936708
+  "trend_updated_at": 1795969531,
+  "shopping_updated_at": 1795969532,
+  "reference_updated_at": 1795969538
 }
