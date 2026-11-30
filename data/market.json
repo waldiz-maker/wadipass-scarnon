@@ -63,7 +63,7 @@
         },
         {
           "period": "2026-11-01",
-          "ratio": 54.03
+          "ratio": 56.38
         }
       ]
     },
@@ -123,7 +123,7 @@
         },
         {
           "period": "2026-11-01",
-          "ratio": 3.66
+          "ratio": 3.85
         }
       ]
     },
@@ -183,20 +183,20 @@
         },
         {
           "period": "2026-11-01",
-          "ratio": 3.49
+          "ratio": 3.61
         }
       ]
     }
   ],
   "trend_summary": {
     "primary_keyword": "야구배트",
-    "state": "최근 관심 감소",
-    "recent_3m_avg": 62.6,
+    "state": "최근 관심 보합",
+    "recent_3m_avg": 63.4,
     "previous_3m_avg": 70.1,
-    "delta_pct": -10.7,
+    "delta_pct": -9.6,
     "latest_period": "2026-11-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 54.0,
+    "latest_ratio": 56.4,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
@@ -259,7 +259,7 @@
         },
         {
           "period": "2026-11-01",
-          "ratio": 49.46
+          "ratio": 52.43
         }
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "period": "2026-11-01",
-          "ratio": 5.76
+          "ratio": 6.06
         }
       ]
     },
@@ -379,7 +379,7 @@
         },
         {
           "period": "2026-11-01",
-          "ratio": 3.78
+          "ratio": 4.22
         }
       ]
     }
@@ -387,12 +387,12 @@
   "shopping_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 보합",
-    "recent_3m_avg": 59.3,
+    "recent_3m_avg": 60.3,
     "previous_3m_avg": 61.2,
-    "delta_pct": -3.1,
+    "delta_pct": -1.5,
     "latest_period": "2026-11-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 49.5,
+    "latest_ratio": 52.4,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
@@ -400,13 +400,13 @@
     "top_age": {
       "group": "40",
       "label": "40대",
-      "index": 81.4,
+      "index": 83.1,
       "period_count": 4
     },
     "top_gender": {
       "group": "m",
       "label": "남성",
-      "index": 83.9,
+      "index": 85.2,
       "period_count": 4
     }
   },
@@ -415,37 +415,37 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-08-29",
-    "period_end": "2026-11-29",
+    "period_start": "2026-08-30",
+    "period_end": "2026-11-30",
     "rows": [
       {
         "group": "40",
         "label": "40대",
-        "index": 81.4,
+        "index": 83.1,
         "period_count": 4
       },
       {
         "group": "50",
         "label": "50대",
-        "index": 29.4,
+        "index": 29.6,
         "period_count": 4
       },
       {
         "group": "10",
         "label": "10대",
-        "index": 21.5,
+        "index": 21.7,
         "period_count": 4
       },
       {
         "group": "30",
         "label": "30대",
-        "index": 17.7,
+        "index": 17.8,
         "period_count": 4
       },
       {
         "group": "20",
         "label": "20대",
-        "index": 8.7,
+        "index": 8.8,
         "period_count": 4
       },
       {
@@ -458,7 +458,7 @@
     "top": {
       "group": "40",
       "label": "40대",
-      "index": 81.4,
+      "index": 83.1,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -468,26 +468,26 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-08-29",
-    "period_end": "2026-11-29",
+    "period_start": "2026-08-30",
+    "period_end": "2026-11-30",
     "rows": [
       {
         "group": "m",
         "label": "남성",
-        "index": 83.9,
+        "index": 85.2,
         "period_count": 4
       },
       {
         "group": "f",
         "label": "여성",
-        "index": 28.5,
+        "index": 28.8,
         "period_count": 4
       }
     ],
     "top": {
       "group": "m",
       "label": "남성",
-      "index": 83.9,
+      "index": 85.2,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86634,
+      "api_total": 86638,
       "items": [
+        {
+          "title": "<b>야구</b> 없는 겨울, '썰'과 '피셜'을 씹는 시간",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003288582&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/047/0002537671",
+          "pub_date": "Mon, 30 Nov 2026 10:41:00 +0900"
+        },
+        {
+          "title": "&quot;텍사스에서 가장 흥미로운 유망주&quot;…美 통계 매체가 주목한 '한국의 오...",
+          "url": "http://www.spochoo.com/news/articleView.html?idxno=132538",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/529/0000079403",
+          "pub_date": "Mon, 30 Nov 2026 09:50:00 +0900"
+        },
+        {
+          "title": "불꽃<b>야구</b>2 박용택, 운명의 한 방",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202611300120",
+          "naver_url": "https://www.bntnews.co.kr/article/view/bnt202611300120",
+          "pub_date": "Mon, 30 Nov 2026 08:50:00 +0900"
+        },
+        {
+          "title": "전설을 넘어 새로운 전설로!",
+          "url": "https://kids.donga.com/news/articleView.html?idxno=170425",
+          "naver_url": "https://kids.donga.com/news/articleView.html?idxno=170425",
+          "pub_date": "Mon, 30 Nov 2026 08:00:00 +0900"
+        },
         {
           "title": "&quot;돈 때문에 <b>야구</b>하는 것 아니다&quot; 급여 전액 기부! 이런 선수를 봤나…보...",
           "url": "http://www.osen.co.kr/article/G1112916712",
           "naver_url": "https://m.sports.naver.com/wbaseball/article/109/0005646948",
           "pub_date": "Mon, 30 Nov 2026 04:44:00 +0900"
-        },
-        {
-          "title": "[그때 그 광고]<b>야구</b>공 닮은 과자, 국민 간식이 되기까지",
-          "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/24/0040",
-          "naver_url": "https://n.news.naver.com/mnews/article/648/0000053079?sid=101",
-          "pub_date": "Sun, 29 Nov 2026 13:00:00 +0900"
-        },
-        {
-          "title": "“너무 늦게 꽃핀 것 같아서…” 묵묵히 버틴 최원준, 가장 빛난 순간 ...",
-          "url": "https://www.sportsseoul.com/news/read/1652944?ref=naver",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/468/0001284102",
-          "pub_date": "Sun, 29 Nov 2026 12:29:00 +0900"
-        },
-        {
-          "title": "'83억 벌었다! 한국에서 유유자적 인생역전...&quot;창원과 NC, 어떤 것과도 ...",
-          "url": "http://www.osen.co.kr/article/G1112916504",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/109/0005646713",
-          "pub_date": "Sun, 29 Nov 2026 11:11:00 +0900"
-        },
-        {
-          "title": "홈런 치고 '빠던'에 MVP까지…학부모 <b>야구</b>대회 휩쓴 아빠의 정체",
-          "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990003.html",
-          "naver_url": "https://n.news.naver.com/mnews/article/448/0000654025?sid=102",
-          "pub_date": "Sun, 29 Nov 2026 08:55:00 +0900"
         }
       ]
     },
@@ -585,40 +585,40 @@
       "api_total": 18479,
       "items": [
         {
-          "title": "[생활체육 입문] <b>야구</b>·테니스·배드민턴·탁구 용품 BEST 10 — 4종목 ....",
-          "url": "https://blog.naver.com/kbs7350/224497529331",
-          "naver_url": "https://blog.naver.com/kbs7350/224497529331",
+          "title": "[CNN 뉴스 어휘집] CNN News Voca #24",
+          "url": "https://blog.naver.com/jsenglishworld/224497943310",
+          "naver_url": "https://blog.naver.com/jsenglishworld/224497943310",
           "pub_date": "20261130"
         },
         {
-          "title": "[시흥실내<b>야구</b>연습장] 배팅, 티볼, 토스볼, 투수 연습까지 풀세팅! ....",
-          "url": "https://blog.naver.com/ohyha/224497376268",
-          "naver_url": "https://blog.naver.com/ohyha/224497376268",
-          "pub_date": "20261129"
+          "title": "제트 프로스테이터스 내야글러브 이마미야 글러브길들이기",
+          "url": "https://blog.naver.com/susanokorea/224493596007",
+          "naver_url": "https://blog.naver.com/susanokorea/224493596007",
+          "pub_date": "20261130"
         },
         {
-          "title": "스톰 폭풍 <b>배트</b> 캡수리",
-          "url": "https://blog.naver.com/misterbaseball/224497187910",
-          "naver_url": "https://blog.naver.com/misterbaseball/224497187910",
-          "pub_date": "20261129"
+          "title": "[17년차 <b>사회인야구</b>단] 2027 시즌, 청주·오창 '어깨동무 <b>야구</b>단'에서 ....",
+          "url": "https://blog.naver.com/rkdxhd123/224497864033",
+          "naver_url": "https://blog.naver.com/rkdxhd123/224497864033",
+          "pub_date": "20261130"
         },
         {
-          "title": "(엔터) <b>야구</b><b>배트</b> 고르는 법, 길이·드롭·공인 규정 확인",
-          "url": "https://blog.naver.com/golden_pado/224496099875",
-          "naver_url": "https://blog.naver.com/golden_pado/224496099875",
-          "pub_date": "20261129"
+          "title": "대구 달서구에서 저학년 <b>야구</b> 취미반을 찾는다면, 다양한 대상별 시....",
+          "url": "https://blog.naver.com/link10428/224497853476",
+          "naver_url": "https://blog.naver.com/link10428/224497853476",
+          "pub_date": "20261130"
         },
         {
-          "title": "다이소 <b>야구</b>용품 내돈내산 리뷰! 입문자·유소년 가성비 꿀템 6종 총....",
-          "url": "https://blog.naver.com/my_dugout/224497085630",
-          "naver_url": "https://blog.naver.com/my_dugout/224497085630",
-          "pub_date": "20261129"
+          "title": "인천 이색 데이트 추천｜커플 <b>야구</b> 데이트 1시간 8만원! 프로선수 출....",
+          "url": "https://blog.naver.com/k_taeng93/224482731987",
+          "naver_url": "https://blog.naver.com/k_taeng93/224482731987",
+          "pub_date": "20261130"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1795992365,
+  "updated_at": 1796010735,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1795992365,
-  "shopping_updated_at": 1795992366,
-  "reference_updated_at": 1795992371
+  "trend_updated_at": 1796010735,
+  "shopping_updated_at": 1796010737,
+  "reference_updated_at": 1796010743
 }
