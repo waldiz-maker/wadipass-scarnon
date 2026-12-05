@@ -502,8 +502,26 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86691,
+      "api_total": 86694,
       "items": [
+        {
+          "title": "낭만이 사라진 시대, 삼성밖에 모르는 바보가 있었다…더 많은 돈보다 ...",
+          "url": "http://www.osen.co.kr/article/G1112919737",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/109/0005649867",
+          "pub_date": "Sat, 05 Dec 2026 21:54:00 +0900"
+        },
+        {
+          "title": "이대호, 방송 최초로 왼손 타격 공개→김준호 대실망 &quot;괜히 기대했네&quot; ...",
+          "url": "http://enews.imbc.com/News/RetrieveNewsInfo/527172",
+          "naver_url": "https://m.entertain.naver.com/article/408/0000330260",
+          "pub_date": "Sat, 05 Dec 2026 20:38:00 +0900"
+        },
+        {
+          "title": "이대호, 방송 최초 왼손 타격에…김준호 &quot;괜히 기대했네&quot; [독박투어]",
+          "url": "https://www.mydaily.co.kr/page/view/2026120519370325345",
+          "naver_url": "https://m.entertain.naver.com/article/117/0004130846",
+          "pub_date": "Sat, 05 Dec 2026 19:37:00 +0900"
+        },
         {
           "title": "이대은, 순항하다 무슨 일…&quot;다들 불안해&quot; 시즌 최종전서 돌발 발언 (불...",
           "url": "https://www.xportsnews.com/article/2226360",
@@ -515,24 +533,6 @@
           "url": "https://sports.hankooki.com/news/articleView.html?idxno=6944821",
           "naver_url": "https://sports.hankooki.com/news/articleView.html?idxno=6944821",
           "pub_date": "Sat, 05 Dec 2026 17:58:00 +0900"
-        },
-        {
-          "title": "이택근, '불꽃<b>야구</b>2' 현역 마지막 타석…덕수고와 최종 격돌",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773328",
-          "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3773328",
-          "pub_date": "Sat, 05 Dec 2026 17:28:00 +0900"
-        },
-        {
-          "title": "'불꽃<b>야구</b>2' 불꽃 파이터즈, 이택근에 승리 선물할까..최종전 치열한 승...",
-          "url": "http://www.osen.co.kr/article/G1112919637",
-          "naver_url": "https://m.entertain.naver.com/article/109/0005649802",
-          "pub_date": "Sat, 05 Dec 2026 16:27:00 +0900"
-        },
-        {
-          "title": "'불꽃<b>야구</b>2' 시즌 최종전 돌입…이택근 마지막 타석에 뭉클",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6377181",
-          "naver_url": "https://m.entertain.naver.com/article/421/0009328580",
-          "pub_date": "Sat, 05 Dec 2026 16:12:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15539,
+      "api_total": 15540,
       "items": [
+        {
+          "title": "신랑수업2 37회 이태성♥류효영, 제작진도 몰랐던 둘만의 식사 | 38회....",
+          "url": "https://blog.naver.com/issueoneview/224505373033",
+          "naver_url": "https://blog.naver.com/issueoneview/224505373033",
+          "pub_date": "20261205"
+        },
+        {
+          "title": "스파이더그립 파워디지털 배팅장갑 - <b>사회인야구</b> 엘리트 선수용 학....",
+          "url": "https://blog.naver.com/ofvgvomkj051828_cz/224504745034",
+          "naver_url": "https://blog.naver.com/ofvgvomkj051828_cz/224504745034",
+          "pub_date": "20261205"
+        },
         {
           "title": "제목: 유소년·<b>사회인 야구</b> 동계 단체복｜기모 후드 AT-2137 16색, 1장....",
           "url": "https://blog.naver.com/edo7387/224505272998",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/s524107/224505207243",
           "naver_url": "https://blog.naver.com/s524107/224505207243",
           "pub_date": "20261205"
-        },
-        {
-          "title": "미즈노 배팅장갑 <b>야구</b> 성인용 프로 타격장갑 55501 화이트 블루",
-          "url": "https://blog.naver.com/zxlppg368874_nw/224504219517",
-          "naver_url": "https://blog.naver.com/zxlppg368874_nw/224504219517",
-          "pub_date": "20261205"
-        },
-        {
-          "title": "체크스윙 판정 기준과 비디오 판독 총정리 (KBO 90도 기준, <b>사회인</b>야....",
-          "url": "https://blog.naver.com/seulabi-info/224505019142",
-          "naver_url": "https://blog.naver.com/seulabi-info/224505019142",
-          "pub_date": "20261205"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1796465387,
+  "updated_at": 1796496342,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1796465387,
-  "shopping_updated_at": 1796465388,
-  "reference_updated_at": 1796465393
+  "trend_updated_at": 1796496342,
+  "shopping_updated_at": 1796496343,
+  "reference_updated_at": 1796496348
 }
