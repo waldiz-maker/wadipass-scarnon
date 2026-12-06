@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86698,
+      "api_total": 86702,
       "items": [
+        {
+          "title": "[인천창조경제혁신센터 2026년 청년 해외진출기지 지원 사업] 운동 기록...",
+          "url": "https://magazine.hankyung.com/job-joy/article/202612062283d",
+          "naver_url": "https://magazine.hankyung.com/job-joy/article/202612062283d",
+          "pub_date": "Sun, 06 Dec 2026 17:10:00 +0900"
+        },
+        {
+          "title": "&quot;KBO리그 보라&quot; 韓 <b>야구</b> 흥행 깜짝 호재? MLB 정상 개막 불투명→美 유력...",
+          "url": "https://www.xportsnews.com/article/2226482",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/311/0002087479",
+          "pub_date": "Sun, 06 Dec 2026 13:01:00 +0900"
+        },
+        {
+          "title": "‘한동희가 <b>배트</b> 대신 배추를…’ 롯데 선수들 사랑 나눔 김장 담그기 ...",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/06/20261206500026?wlog_tag3=naver",
+          "naver_url": "https://n.news.naver.com/mnews/article/081/0003706290?sid=102",
+          "pub_date": "Sun, 06 Dec 2026 10:56:00 +0900"
+        },
+        {
+          "title": "[르포] 관중 1만명 몰려도 중계엔 '전용 차선'…LG유플러스, 5G 단독모드...",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002106",
+          "naver_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002106",
+          "pub_date": "Sun, 06 Dec 2026 10:52:00 +0900"
+        },
         {
           "title": "방출에 은퇴식도 못했던 이택근…6년만에 ‘불꽃<b>야구</b>’서 마지막 스윙",
           "url": "https://www.sportsseoul.com/news/read/1654515?ref=naver",
           "naver_url": "https://m.entertain.naver.com/article/468/0001285681",
           "pub_date": "Sun, 06 Dec 2026 09:05:00 +0900"
-        },
-        {
-          "title": "[현장] 5G 단독모드 시대 개막…LG유플러스, 고척돔서 통신 기술 실증",
-          "url": "https://www.newswhoplus.com/news/articleView.html?idxno=76251",
-          "naver_url": "https://www.newswhoplus.com/news/articleView.html?idxno=76251",
-          "pub_date": "Sun, 06 Dec 2026 09:00:00 +0900"
-        },
-        {
-          "title": "308억원의 영광, 그래도 이별에는 예의가 필요하다 [조수영의 구설(球說...",
-          "url": "https://www.hankyung.com/article/202612051498i",
-          "naver_url": "https://n.news.naver.com/mnews/article/015/0005362370?sid=103",
-          "pub_date": "Sun, 06 Dec 2026 08:01:00 +0900"
-        },
-        {
-          "title": "[포토] 이만수 사인 <b>배트</b> 270만원 낙찰… 한국발달장애인<b>야구</b>소프트볼협...",
-          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028493",
-          "naver_url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028493",
-          "pub_date": "Sun, 06 Dec 2026 07:18:00 +0900"
-        },
-        {
-          "title": "낭만이 사라진 시대, 삼성밖에 모르는 바보가 있었다…더 많은 돈보다 ...",
-          "url": "http://www.osen.co.kr/article/G1112919737",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/109/0005649867",
-          "pub_date": "Sat, 05 Dec 2026 21:54:00 +0900"
         }
       ]
     },
@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15541,
+      "api_total": 15545,
       "items": [
+        {
+          "title": "배팅장갑 오래 쓰는 법, 그립감 좋은 제품 고르는 4가지 기준",
+          "url": "https://blog.naver.com/ehdghks3920/224506135932",
+          "naver_url": "https://blog.naver.com/ehdghks3920/224506135932",
+          "pub_date": "20261206"
+        },
+        {
+          "title": "겨울에 <b>야구</b> 쉬면 감각 떨어질까?｜<b>사회인야구</b> 겨울 실내훈련, 이렇....",
+          "url": "https://blog.naver.com/kthss0000/224505896874",
+          "naver_url": "https://blog.naver.com/kthss0000/224505896874",
+          "pub_date": "20261206"
+        },
+        {
+          "title": "스파이더그립 논슬립 합피 배팅장갑 사이즈 선택 꿀팁 및 솔직 후기",
+          "url": "https://blog.naver.com/joooooony_1023/224505845516",
+          "naver_url": "https://blog.naver.com/joooooony_1023/224505845516",
+          "pub_date": "20261206"
+        },
+        {
+          "title": "성남시유소년<b>야구</b>단 타격의 기본은 스윙입니다!!!",
+          "url": "https://blog.naver.com/thegyusik/224502767695",
+          "naver_url": "https://blog.naver.com/thegyusik/224502767695",
+          "pub_date": "20261206"
+        },
         {
           "title": "[주간운동기록] 11/29 ~ 12/5 : 전 주 대비 2시간 늘어난 운동의 결과",
           "url": "https://blog.naver.com/cis87/224505437255",
           "naver_url": "https://blog.naver.com/cis87/224505437255",
           "pub_date": "20261206"
-        },
-        {
-          "title": "신랑수업2 37회 이태성♥류효영, 제작진도 몰랐던 둘만의 식사 | 38회....",
-          "url": "https://blog.naver.com/issueoneview/224505373033",
-          "naver_url": "https://blog.naver.com/issueoneview/224505373033",
-          "pub_date": "20261205"
-        },
-        {
-          "title": "스파이더그립 파워디지털 배팅장갑 - <b>사회인야구</b> 엘리트 선수용 학....",
-          "url": "https://blog.naver.com/ofvgvomkj051828_cz/224504745034",
-          "naver_url": "https://blog.naver.com/ofvgvomkj051828_cz/224504745034",
-          "pub_date": "20261205"
-        },
-        {
-          "title": "제목: 유소년·<b>사회인 야구</b> 동계 단체복｜기모 후드 AT-2137 16색, 1장....",
-          "url": "https://blog.naver.com/edo7387/224505272998",
-          "naver_url": "https://blog.naver.com/edo7387/224505272998",
-          "pub_date": "20261205"
-        },
-        {
-          "title": "&quot;전국민이 분노 폭발했다&quot; 장나라 머리 향해 <b>배트</b> 휘두른 <b>야구</b>선수....",
-          "url": "https://blog.naver.com/gungthai365/224504233656",
-          "naver_url": "https://blog.naver.com/gungthai365/224504233656",
-          "pub_date": "20261205"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1796517729,
+  "updated_at": 1796544745,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1796517729,
-  "shopping_updated_at": 1796517731,
-  "reference_updated_at": 1796517743
+  "trend_updated_at": 1796544745,
+  "shopping_updated_at": 1796544747,
+  "reference_updated_at": 1796544759
 }
