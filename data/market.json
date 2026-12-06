@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86708,
+      "api_total": 86709,
       "items": [
+        {
+          "title": "“부족한 것들을 알아가는 기회였다” 안현민, 2026시즌 부진이 차라리...",
+          "url": "https://www.mk.co.kr/article/12227340",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/410/0001149371",
+          "pub_date": "Mon, 07 Dec 2026 08:01:00 +0900"
+        },
         {
           "title": "류현진 잡고 동점타까지 터트린 이정후, 감독 대결서 웃었다!…'홈런 서...",
           "url": "https://www.xportsnews.com/article/2226630",
@@ -527,12 +533,6 @@
           "url": "https://www.sportsworldi.com/newsView/20261206510204",
           "naver_url": "https://m.sports.naver.com/kbaseball/article/396/0000762947",
           "pub_date": "Sun, 06 Dec 2026 21:36:00 +0900"
-        },
-        {
-          "title": "이정후 던지고 류현진 치고! 한국 <b>야구</b> 신구 세대가 벌인 훈훈한 대결 ...",
-          "url": "https://www.mk.co.kr/article/12227334",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/410/0001149358",
-          "pub_date": "Sun, 06 Dec 2026 21:15:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15545,
+      "api_total": 15548,
       "items": [
+        {
+          "title": "김해<b>사회인야구</b>레슨, <b>배트</b> 그립과 손 위치부터 다시 점검해보세요.",
+          "url": "https://blog.naver.com/yg-yoon-coach/224506739044",
+          "naver_url": "https://blog.naver.com/yg-yoon-coach/224506739044",
+          "pub_date": "20261207"
+        },
+        {
+          "title": "<b>사회인야구</b> 연습 공간을 찾으며 비교해 본 태그업 베이스볼, 광주야....",
+          "url": "https://blog.naver.com/chmois32985/224506721677",
+          "naver_url": "https://blog.naver.com/chmois32985/224506721677",
+          "pub_date": "20261207"
+        },
         {
           "title": "수원 실내<b>야구</b>장 찾다가 발견한 곳! 배팅부터 탁구까지 가능한 홈런....",
           "url": "https://blog.naver.com/chanimolly/224506020757",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/ehdghks3920/224506135932",
           "naver_url": "https://blog.naver.com/ehdghks3920/224506135932",
           "pub_date": "20261206"
-        },
-        {
-          "title": "겨울에 <b>야구</b> 쉬면 감각 떨어질까?｜<b>사회인야구</b> 겨울 실내훈련, 이렇....",
-          "url": "https://blog.naver.com/kthss0000/224505896874",
-          "naver_url": "https://blog.naver.com/kthss0000/224505896874",
-          "pub_date": "20261206"
-        },
-        {
-          "title": "스파이더그립 논슬립 합피 배팅장갑 사이즈 선택 꿀팁 및 솔직 후기",
-          "url": "https://blog.naver.com/joooooony_1023/224505845516",
-          "naver_url": "https://blog.naver.com/joooooony_1023/224505845516",
-          "pub_date": "20261206"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1796576810,
+  "updated_at": 1796599116,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1796576810,
-  "shopping_updated_at": 1796576813,
-  "reference_updated_at": 1796576822
+  "trend_updated_at": 1796599116,
+  "shopping_updated_at": 1796599118,
+  "reference_updated_at": 1796599122
 }
