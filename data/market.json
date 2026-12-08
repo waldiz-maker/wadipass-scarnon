@@ -502,8 +502,26 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86721,
+      "api_total": 86724,
       "items": [
+        {
+          "title": "여학생 2410명이 <b>야구</b>·소프트볼로 하나됐다! 전국 8개 학교서 176회 강습...",
+          "url": "https://www.starnewskorea.com/sports/2026/12/08/2026120817131784114",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/108/0003494059",
+          "pub_date": "Tue, 08 Dec 2026 22:01:00 +0900"
+        },
+        {
+          "title": "[오피셜]KIA 재계약으로 벌써 세 번째 시즌...시라카와의 무엇이 KBO를 반...",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1729229",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/445/0000497068",
+          "pub_date": "Tue, 08 Dec 2026 17:01:00 +0900"
+        },
+        {
+          "title": "폐신칸센 알루미늄이 어린이 <b>야구 배트</b>로 바뀌는 과정",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=418587",
+          "naver_url": "https://www.vegannews.co.kr/news/article.html?no=418587",
+          "pub_date": "Tue, 08 Dec 2026 14:58:00 +0900"
+        },
         {
           "title": "‘한국엔 왜 이런 <b>야구</b>선수가 없을까’ 시애틀 스타, 아이들 위해 8억 원...",
           "url": "https://mhnse.com/news/articleView.html?idxno=1728875",
@@ -515,24 +533,6 @@
           "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028506",
           "naver_url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028506",
           "pub_date": "Tue, 08 Dec 2026 06:00:00 +0900"
-        },
-        {
-          "title": "‘불꽃<b>야구</b>2’ 신재영, 덕수고 ‘<b>야구</b> 천재’에 분노 버튼..파이터즈 비...",
-          "url": "http://www.breaknews.com/1257480",
-          "naver_url": "http://www.breaknews.com/1257480",
-          "pub_date": "Mon, 07 Dec 2026 17:42:00 +0900"
-        },
-        {
-          "title": "'에이스' 신재영마저 긴장…'불꽃<b>야구</b>2' 시즌 최종전 뒤흔든 '<b>야구</b> 천재...",
-          "url": "https://www.xportsnews.com/article/2226814",
-          "naver_url": "https://m.entertain.naver.com/article/311/0002087789",
-          "pub_date": "Mon, 07 Dec 2026 15:26:00 +0900"
-        },
-        {
-          "title": "BNK부산은행, 유소년 <b>야구</b> 발전 후원금 전달…초중고 <b>야구</b>부 17곳 지원",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321696",
-          "naver_url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321696",
-          "pub_date": "Mon, 07 Dec 2026 14:34:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15563,
+      "api_total": 15565,
       "items": [
+        {
+          "title": "너 자신을 연단하라ㅡ안양25시 <b>야구</b>센터 <b>야구</b>센터 실내<b>야구</b>연습장",
+          "url": "https://blog.naver.com/jjsook1777/224508839673",
+          "naver_url": "https://blog.naver.com/jjsook1777/224508839673",
+          "pub_date": "20261208"
+        },
+        {
+          "title": "섀도우 (쉐도우) <b>야구</b> 글러브 프리뷰 | 강렬한 로고의 재팬킵 투수, ....",
+          "url": "https://blog.naver.com/ih_yeo0123/224509011777",
+          "naver_url": "https://blog.naver.com/ih_yeo0123/224509011777",
+          "pub_date": "20261208"
+        },
         {
           "title": "<b>사회인야구</b> 훈련장!!",
           "url": "https://blog.naver.com/rewqas11/224508407627",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/pastelpurple/224508236269",
           "naver_url": "https://blog.naver.com/pastelpurple/224508236269",
           "pub_date": "20261208"
-        },
-        {
-          "title": "<b>사회인야구</b> 입문 2편 – <b>야구</b> 장비, 무엇부터 준비해야 할까? - 4. 야....",
-          "url": "https://blog.naver.com/6aseball/224508198718",
-          "naver_url": "https://blog.naver.com/6aseball/224508198718",
-          "pub_date": "20261208"
-        },
-        {
-          "title": "[대박특집261208]폭등장전에 벌어지는 전조/테슬라와스페이스x합병취....",
-          "url": "https://blog.naver.com/stocktutor/224508023213",
-          "naver_url": "https://blog.naver.com/stocktutor/224508023213",
-          "pub_date": "20261208"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1796705061,
+  "updated_at": 1796745526,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1796705061,
-  "shopping_updated_at": 1796705062,
-  "reference_updated_at": 1796705067
+  "trend_updated_at": 1796745526,
+  "shopping_updated_at": 1796745528,
+  "reference_updated_at": 1796745533
 }
