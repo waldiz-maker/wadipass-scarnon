@@ -63,7 +63,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 17.53
+          "ratio": 19.08
         }
       ]
     },
@@ -123,7 +123,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.24
+          "ratio": 1.35
         }
       ]
     },
@@ -183,7 +183,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 0.55
+          "ratio": 0.62
         }
       ]
     }
@@ -191,12 +191,12 @@
   "trend_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 47.2,
+    "recent_3m_avg": 47.8,
     "previous_3m_avg": 64.1,
-    "delta_pct": -26.4,
+    "delta_pct": -25.4,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 17.5,
+    "latest_ratio": 19.1,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
@@ -259,7 +259,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 15.35
+          "ratio": 16.6
         }
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.98
+          "ratio": 2.02
         }
       ]
     },
@@ -379,7 +379,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 0.9
+          "ratio": 0.95
         }
       ]
     }
@@ -387,12 +387,12 @@
   "shopping_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 41.6,
+    "recent_3m_avg": 42.0,
     "previous_3m_avg": 60.5,
-    "delta_pct": -31.2,
+    "delta_pct": -30.6,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 15.3,
+    "latest_ratio": 16.6,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
@@ -400,13 +400,13 @@
     "top_age": {
       "group": "40",
       "label": "40대",
-      "index": 71.0,
+      "index": 71.6,
       "period_count": 4
     },
     "top_gender": {
       "group": "m",
       "label": "남성",
-      "index": 70.7,
+      "index": 71.2,
       "period_count": 4
     }
   },
@@ -415,13 +415,13 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-10",
-    "period_end": "2026-12-11",
+    "period_start": "2026-09-11",
+    "period_end": "2026-12-12",
     "rows": [
       {
         "group": "40",
         "label": "40대",
-        "index": 71.0,
+        "index": 71.6,
         "period_count": 4
       },
       {
@@ -433,13 +433,13 @@
       {
         "group": "10",
         "label": "10대",
-        "index": 19.1,
+        "index": 19.3,
         "period_count": 4
       },
       {
         "group": "30",
         "label": "30대",
-        "index": 14.4,
+        "index": 14.5,
         "period_count": 4
       },
       {
@@ -458,7 +458,7 @@
     "top": {
       "group": "40",
       "label": "40대",
-      "index": 71.0,
+      "index": 71.6,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -468,26 +468,26 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-10",
-    "period_end": "2026-12-11",
+    "period_start": "2026-09-11",
+    "period_end": "2026-12-12",
     "rows": [
       {
         "group": "m",
         "label": "남성",
-        "index": 70.7,
+        "index": 71.2,
         "period_count": 4
       },
       {
         "group": "f",
         "label": "여성",
-        "index": 25.0,
+        "index": 25.1,
         "period_count": 4
       }
     ],
     "top": {
       "group": "m",
       "label": "남성",
-      "index": 70.7,
+      "index": 71.2,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15593,
+      "api_total": 15597,
       "items": [
+        {
+          "title": "포수 가방이 들어가는 세단 찾기",
+          "url": "https://blog.naver.com/king971570/224511910795",
+          "naver_url": "https://blog.naver.com/king971570/224511910795",
+          "pub_date": "20261212"
+        },
+        {
+          "title": "유소년<b>야구</b> 입문부터 실력 향상까지, 나이와 경험에 맞춰 배우는 광....",
+          "url": "https://blog.naver.com/ykcaedlxkocroom/224512988889",
+          "naver_url": "https://blog.naver.com/ykcaedlxkocroom/224512988889",
+          "pub_date": "20261211"
+        },
+        {
+          "title": "녹스 타이탄 X 팀 코리아 ver. 실사용 후기 | 2026년 KBN 인증 미들 밸런....",
+          "url": "https://blog.naver.com/ih_yeo0123/224512973321",
+          "naver_url": "https://blog.naver.com/ih_yeo0123/224512973321",
+          "pub_date": "20261211"
+        },
         {
           "title": "유소년<b>야구</b>를 처음 접한다면 연령과 현재 경험이 출발점, 자녀에게 ....",
           "url": "https://blog.naver.com/w969o5fl/224512702407",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/fish2269/224512621885",
           "naver_url": "https://blog.naver.com/fish2269/224512621885",
           "pub_date": "20261211"
-        },
-        {
-          "title": "아이들의 꿈부터 어르신의 건강까지, <b>사회</b>적협동조합 드림즈!",
-          "url": "https://blog.naver.com/kiss800125/224512569721",
-          "naver_url": "https://blog.naver.com/kiss800125/224512569721",
-          "pub_date": "20261211"
-        },
-        {
-          "title": "[10월 요약] 나는 여기서 12월에 10월 요약을 쓰는 선택을 해버려",
-          "url": "https://blog.naver.com/hari_nuna_lush/224512557377",
-          "naver_url": "https://blog.naver.com/hari_nuna_lush/224512557377",
-          "pub_date": "20261211"
-        },
-        {
-          "title": "<b>사회인야구</b> <b>배트</b> 비교 3종, 오마하·불도끼 파워·비비드 악셀 가격....",
-          "url": "https://blog.naver.com/homecostnote/224511971607",
-          "naver_url": "https://blog.naver.com/homecostnote/224511971607",
-          "pub_date": "20261211"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1796984071,
+  "updated_at": 1797045836,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1796984071,
-  "shopping_updated_at": 1796984073,
-  "reference_updated_at": 1796984079
+  "trend_updated_at": 1797045836,
+  "shopping_updated_at": 1797045837,
+  "reference_updated_at": 1797045842
 }
