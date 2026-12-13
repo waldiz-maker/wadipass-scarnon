@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86789,
+      "api_total": 86793,
       "items": [
+        {
+          "title": "&quot;기계 같다, 연구 대상이야&quot; 이런 선수가 한국서 뛰었다니…68세에 홈런...",
+          "url": "http://www.osen.co.kr/article/G1112923039",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/109/0005653210",
+          "pub_date": "Mon, 14 Dec 2026 07:22:00 +0900"
+        },
+        {
+          "title": "김우빈, <b>야구</b>천재 한시현 차빈 든든 “이번 시즌 우승은 우리 덕천고”...",
+          "url": "https://www.newsen.com/news_view.php?uid=202612140443521710",
+          "naver_url": "https://m.entertain.naver.com/article/609/0001197031",
+          "pub_date": "Mon, 14 Dec 2026 06:11:00 +0900"
+        },
+        {
+          "title": "'기프트' 김우빈 눈 옳았다, 차빈 'C' 투수→'A' 타자 변신 성공 [종합]",
+          "url": "http://www.tvdaily.co.kr/read.php3?aid=17971695581813413002",
+          "naver_url": "https://m.entertain.naver.com/article/440/0000056274",
+          "pub_date": "Sun, 13 Dec 2026 23:59:00 +0900"
+        },
+        {
+          "title": "'C급 투수' 차빈, 홈런 한방에 역전…타자는 'A급'('기프트')[셀럽캡처]",
+          "url": "http://www.celuvmedia.com/article.php?aid=1797167860532539006",
+          "naver_url": "http://www.celuvmedia.com/article.php?aid=1797167860532539006",
+          "pub_date": "Sun, 13 Dec 2026 22:20:00 +0900"
+        },
         {
           "title": "&quot;20분 남았어, 벼락치기 하자&quot; 日 투수 황당 전화…연락 끊긴 ML 직장폐...",
           "url": "https://www.sportschosun.com/baseball/2026-12-13/202612130100075650005848",
           "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004474730",
           "pub_date": "Sun, 13 Dec 2026 11:03:00 +0900"
-        },
-        {
-          "title": "김우빈 충격, 선 넘은 서은수 <b>야구배트</b> 위협‥전학생들 떠나 또 위기 (기...",
-          "url": "https://www.newsen.com/news_view.php?uid=202612130620081710",
-          "naver_url": "https://m.entertain.naver.com/article/609/0001196805",
-          "pub_date": "Sun, 13 Dec 2026 06:33:00 +0900"
-        },
-        {
-          "title": "서은수, 김우빈 독설에 <b>야구 배트</b> 들었다 &quot;네 방식은 완전 틀려먹었어&quot;",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=789326",
-          "naver_url": "https://www.slist.kr/news/articleView.html?idxno=789326",
-          "pub_date": "Sat, 12 Dec 2026 22:52:00 +0900"
-        },
-        {
-          "title": "김우빈vs서은수, 과격한 대립 시작... &quot;서은수, <b>야구 배트</b> 들고 김우빈 ...",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1734737",
-          "naver_url": "https://m.entertain.naver.com/article/445/0000498074",
-          "pub_date": "Sat, 12 Dec 2026 22:11:00 +0900"
-        },
-        {
-          "title": "‘기프트’ 차빈·한시현·김용하, 실제 <b>야구</b>선수 출신 배우들이 그라운...",
-          "url": "https://www.wikitree.co.kr/articles/1182720",
-          "naver_url": "https://www.wikitree.co.kr/articles/1182720",
-          "pub_date": "Sat, 12 Dec 2026 21:56:00 +0900"
         }
       ]
     },
@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15609,
+      "api_total": 15612,
       "items": [
+        {
+          "title": "김해<b>사회인야구</b>레슨, 타격이 무너질 때는 손보다 앞발 착지를 먼저 ....",
+          "url": "https://blog.naver.com/yg-yoon-coach/224515125844",
+          "naver_url": "https://blog.naver.com/yg-yoon-coach/224515125844",
+          "pub_date": "20261214"
+        },
+        {
+          "title": "시흥 은계지구 실내<b>야구</b>장, 아이와 함께 <b>야구</b>하기 좋은 공간 ⚾",
+          "url": "https://blog.naver.com/hyejin2467/224515040545",
+          "naver_url": "https://blog.naver.com/hyejin2467/224515040545",
+          "pub_date": "20261214"
+        },
+        {
+          "title": "게임원 공식 홈페이지 접속 바로가기 www.gameone.kr",
+          "url": "https://blog.naver.com/newmin0521/224514756145",
+          "naver_url": "https://blog.naver.com/newmin0521/224514756145",
+          "pub_date": "20261213"
+        },
+        {
+          "title": "반드시 할 일과 하지 않을 일 - 워런 버핏 투자 노트",
+          "url": "https://blog.naver.com/best-passion/224514686381",
+          "naver_url": "https://blog.naver.com/best-passion/224514686381",
+          "pub_date": "20261213"
+        },
         {
           "title": "태권도 축구 농구 <b>야구</b> 스키 수영 스킨스쿠버 헬스 발레 필라테스 ....",
           "url": "https://blog.naver.com/sini1983/224514506630",
           "naver_url": "https://blog.naver.com/sini1983/224514506630",
-          "pub_date": "20261213"
-        },
-        {
-          "title": "롤링스 로진백 <b>야구</b>용품 송진가루 투수 손끝 미끄럼 방지 실리카 배....",
-          "url": "https://blog.naver.com/jmbrhnguqjgv/224514433502",
-          "naver_url": "https://blog.naver.com/jmbrhnguqjgv/224514433502",
-          "pub_date": "20261213"
-        },
-        {
-          "title": "남양주 <b>야구</b> 원포인트 레슨에서 다들 놀라는 지점 네 가지, 심베이....",
-          "url": "https://blog.naver.com/ehdghks3920/224514197433",
-          "naver_url": "https://blog.naver.com/ehdghks3920/224514197433",
-          "pub_date": "20261213"
-        },
-        {
-          "title": "<b>야구</b>는 겨울에 성장한다! <b>사회인야구</b>를 하는 나의 겨울 이야기 ⚾️",
-          "url": "https://blog.naver.com/soulfreej2h/224514181369",
-          "naver_url": "https://blog.naver.com/soulfreej2h/224514181369",
-          "pub_date": "20261213"
-        },
-        {
-          "title": "<b>사회인야구</b>에서 타격과 투구의 어려움을 줄이려면? 더굳파워랩의 ....",
-          "url": "https://blog.naver.com/zplyiseti/224514163578",
-          "naver_url": "https://blog.naver.com/zplyiseti/224514163578",
           "pub_date": "20261213"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797147883,
+  "updated_at": 1797203438,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797147883,
-  "shopping_updated_at": 1797147884,
-  "reference_updated_at": 1797147889
+  "trend_updated_at": 1797203438,
+  "shopping_updated_at": 1797203439,
+  "reference_updated_at": 1797203445
 }
