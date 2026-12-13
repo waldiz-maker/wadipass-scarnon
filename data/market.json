@@ -63,7 +63,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 19.08
+          "ratio": 21.73
         }
       ]
     },
@@ -123,7 +123,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.35
+          "ratio": 1.48
         }
       ]
     },
@@ -183,7 +183,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 0.62
+          "ratio": 0.67
         }
       ]
     }
@@ -191,12 +191,12 @@
   "trend_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 47.8,
+    "recent_3m_avg": 48.6,
     "previous_3m_avg": 64.1,
-    "delta_pct": -25.4,
+    "delta_pct": -24.2,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 19.1,
+    "latest_ratio": 21.7,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
@@ -259,7 +259,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 16.6
+          "ratio": 17.85
         }
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 2.02
+          "ratio": 2.15
         }
       ]
     },
@@ -387,12 +387,12 @@
   "shopping_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 42.0,
+    "recent_3m_avg": 42.4,
     "previous_3m_avg": 60.5,
-    "delta_pct": -30.6,
+    "delta_pct": -29.9,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 16.6,
+    "latest_ratio": 17.9,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
@@ -400,13 +400,13 @@
     "top_age": {
       "group": "40",
       "label": "40대",
-      "index": 71.6,
+      "index": 71.9,
       "period_count": 4
     },
     "top_gender": {
       "group": "m",
       "label": "남성",
-      "index": 71.2,
+      "index": 71.6,
       "period_count": 4
     }
   },
@@ -415,25 +415,25 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-11",
-    "period_end": "2026-12-12",
+    "period_start": "2026-09-12",
+    "period_end": "2026-12-13",
     "rows": [
       {
         "group": "40",
         "label": "40대",
-        "index": 71.6,
+        "index": 71.9,
         "period_count": 4
       },
       {
         "group": "50",
         "label": "50대",
-        "index": 25.2,
+        "index": 25.3,
         "period_count": 4
       },
       {
         "group": "10",
         "label": "10대",
-        "index": 19.3,
+        "index": 19.4,
         "period_count": 4
       },
       {
@@ -445,7 +445,7 @@
       {
         "group": "20",
         "label": "20대",
-        "index": 6.4,
+        "index": 6.6,
         "period_count": 4
       },
       {
@@ -458,7 +458,7 @@
     "top": {
       "group": "40",
       "label": "40대",
-      "index": 71.6,
+      "index": 71.9,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -468,26 +468,26 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-11",
-    "period_end": "2026-12-12",
+    "period_start": "2026-09-12",
+    "period_end": "2026-12-13",
     "rows": [
       {
         "group": "m",
         "label": "남성",
-        "index": 71.2,
+        "index": 71.6,
         "period_count": 4
       },
       {
         "group": "f",
         "label": "여성",
-        "index": 25.1,
+        "index": 25.3,
         "period_count": 4
       }
     ],
     "top": {
       "group": "m",
       "label": "남성",
-      "index": 71.2,
+      "index": 71.6,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -502,8 +502,20 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86787,
+      "api_total": 86789,
       "items": [
+        {
+          "title": "&quot;20분 남았어, 벼락치기 하자&quot; 日 투수 황당 전화…연락 끊긴 ML 직장폐...",
+          "url": "https://www.sportschosun.com/baseball/2026-12-13/202612130100075650005848",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004474730",
+          "pub_date": "Sun, 13 Dec 2026 11:03:00 +0900"
+        },
+        {
+          "title": "김우빈 충격, 선 넘은 서은수 <b>야구배트</b> 위협‥전학생들 떠나 또 위기 (기...",
+          "url": "https://www.newsen.com/news_view.php?uid=202612130620081710",
+          "naver_url": "https://m.entertain.naver.com/article/609/0001196805",
+          "pub_date": "Sun, 13 Dec 2026 06:33:00 +0900"
+        },
         {
           "title": "서은수, 김우빈 독설에 <b>야구 배트</b> 들었다 &quot;네 방식은 완전 틀려먹었어&quot;",
           "url": "https://www.slist.kr/news/articleView.html?idxno=789326",
@@ -521,18 +533,6 @@
           "url": "https://www.wikitree.co.kr/articles/1182720",
           "naver_url": "https://www.wikitree.co.kr/articles/1182720",
           "pub_date": "Sat, 12 Dec 2026 21:56:00 +0900"
-        },
-        {
-          "title": "서은수, 김우빈에 &quot;너 진짜 구제불능이구나&quot; <b>야구 배트</b> 들고 분노('기프...",
-          "url": "http://www.celuvmedia.com/article.php?aid=1797079454532518006",
-          "naver_url": "http://www.celuvmedia.com/article.php?aid=1797079454532518006",
-          "pub_date": "Sat, 12 Dec 2026 21:56:00 +0900"
-        },
-        {
-          "title": "‘기프트’ 김우빈 vs 서은수 덕천고 <b>야구</b>부 리빌딩 충돌",
-          "url": "https://enter.etoday.co.kr/news/view/306578",
-          "naver_url": "https://enter.etoday.co.kr/news/view/306578",
-          "pub_date": "Sat, 12 Dec 2026 21:10:00 +0900"
         }
       ]
     },
@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15602,
+      "api_total": 15609,
       "items": [
         {
-          "title": "5살부터 고등학교 1학년까지 유소년<b>야구</b>단 교육, 연령별 훈련을 알....",
-          "url": "https://blog.naver.com/imprint47918/224513910095",
-          "naver_url": "https://blog.naver.com/imprint47918/224513910095",
-          "pub_date": "20261212"
+          "title": "태권도 축구 농구 <b>야구</b> 스키 수영 스킨스쿠버 헬스 발레 필라테스 ....",
+          "url": "https://blog.naver.com/sini1983/224514506630",
+          "naver_url": "https://blog.naver.com/sini1983/224514506630",
+          "pub_date": "20261213"
         },
         {
-          "title": "타격부터 수비까지 막막한 <b>사회인야구</b> 입문자라면, 양재역 더굳파....",
-          "url": "https://blog.naver.com/n65981/224513888975",
-          "naver_url": "https://blog.naver.com/n65981/224513888975",
-          "pub_date": "20261212"
+          "title": "롤링스 로진백 <b>야구</b>용품 송진가루 투수 손끝 미끄럼 방지 실리카 배....",
+          "url": "https://blog.naver.com/jmbrhnguqjgv/224514433502",
+          "naver_url": "https://blog.naver.com/jmbrhnguqjgv/224514433502",
+          "pub_date": "20261213"
         },
         {
-          "title": "&quot;스윙 밴드 하나로 타격이 바뀔까?&quot; 겨울 <b>야구</b> 훈련용품 가이드",
-          "url": "https://blog.naver.com/babbaseball/224513816143",
-          "naver_url": "https://blog.naver.com/babbaseball/224513816143",
-          "pub_date": "20261212"
+          "title": "남양주 <b>야구</b> 원포인트 레슨에서 다들 놀라는 지점 네 가지, 심베이....",
+          "url": "https://blog.naver.com/ehdghks3920/224514197433",
+          "naver_url": "https://blog.naver.com/ehdghks3920/224514197433",
+          "pub_date": "20261213"
         },
         {
-          "title": "미국을 안다는 착각(구절판)2/2",
-          "url": "https://blog.naver.com/tigermas/224513729001",
-          "naver_url": "https://blog.naver.com/tigermas/224513729001",
-          "pub_date": "20261212"
+          "title": "<b>야구</b>는 겨울에 성장한다! <b>사회인야구</b>를 하는 나의 겨울 이야기 ⚾️",
+          "url": "https://blog.naver.com/soulfreej2h/224514181369",
+          "naver_url": "https://blog.naver.com/soulfreej2h/224514181369",
+          "pub_date": "20261213"
         },
         {
-          "title": "<b>사회인 야구</b> 첫 <b>야구</b>화, 비싼 것보다 먼저 확인할 3가지",
-          "url": "https://blog.naver.com/lgoodl78/224513676637",
-          "naver_url": "https://blog.naver.com/lgoodl78/224513676637",
-          "pub_date": "20261212"
+          "title": "<b>사회인야구</b>에서 타격과 투구의 어려움을 줄이려면? 더굳파워랩의 ....",
+          "url": "https://blog.naver.com/zplyiseti/224514163578",
+          "naver_url": "https://blog.naver.com/zplyiseti/224514163578",
+          "pub_date": "20261213"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797100848,
+  "updated_at": 1797147883,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797100848,
-  "shopping_updated_at": 1797100849,
-  "reference_updated_at": 1797100854
+  "trend_updated_at": 1797147883,
+  "shopping_updated_at": 1797147884,
+  "reference_updated_at": 1797147889
 }
