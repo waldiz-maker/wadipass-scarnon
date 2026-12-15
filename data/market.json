@@ -63,7 +63,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 24.11
+          "ratio": 26.04
         }
       ]
     },
@@ -123,7 +123,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.65
+          "ratio": 1.7
         }
       ]
     },
@@ -183,7 +183,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 0.75
+          "ratio": 0.87
         }
       ]
     }
@@ -191,12 +191,12 @@
   "trend_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 49.4,
+    "recent_3m_avg": 50.1,
     "previous_3m_avg": 64.1,
-    "delta_pct": -22.9,
+    "delta_pct": -21.8,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 24.1,
+    "latest_ratio": 26.0,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
@@ -259,7 +259,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 20.95
+          "ratio": 22.37
         }
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 2.45
+          "ratio": 2.49
         }
       ]
     },
@@ -387,12 +387,12 @@
   "shopping_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 43.5,
+    "recent_3m_avg": 43.9,
     "previous_3m_avg": 60.5,
-    "delta_pct": -28.1,
+    "delta_pct": -27.4,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 20.9,
+    "latest_ratio": 22.4,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
@@ -400,13 +400,13 @@
     "top_age": {
       "group": "40",
       "label": "40대",
-      "index": 72.6,
+      "index": 73.1,
       "period_count": 4
     },
     "top_gender": {
       "group": "m",
       "label": "남성",
-      "index": 72.2,
+      "index": 72.6,
       "period_count": 4
     }
   },
@@ -415,19 +415,19 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-13",
-    "period_end": "2026-12-14",
+    "period_start": "2026-09-14",
+    "period_end": "2026-12-15",
     "rows": [
       {
         "group": "40",
         "label": "40대",
-        "index": 72.6,
+        "index": 73.1,
         "period_count": 4
       },
       {
         "group": "50",
         "label": "50대",
-        "index": 25.4,
+        "index": 25.5,
         "period_count": 4
       },
       {
@@ -439,7 +439,7 @@
       {
         "group": "30",
         "label": "30대",
-        "index": 16.2,
+        "index": 16.4,
         "period_count": 4
       },
       {
@@ -451,14 +451,14 @@
       {
         "group": "60",
         "label": "60대 이상",
-        "index": 4.2,
+        "index": 4.3,
         "period_count": 4
       }
     ],
     "top": {
       "group": "40",
       "label": "40대",
-      "index": 72.6,
+      "index": 73.1,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -468,26 +468,26 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-13",
-    "period_end": "2026-12-14",
+    "period_start": "2026-09-14",
+    "period_end": "2026-12-15",
     "rows": [
       {
         "group": "m",
         "label": "남성",
-        "index": 72.2,
+        "index": 72.6,
         "period_count": 4
       },
       {
         "group": "f",
         "label": "여성",
-        "index": 26.4,
+        "index": 26.7,
         "period_count": 4
       }
     ],
     "top": {
       "group": "m",
       "label": "남성",
-      "index": 72.2,
+      "index": 72.6,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86820,
+      "api_total": 86892,
       "items": [
         {
-          "title": "&quot;이러다 죽을수도 있겠는데?&quot; 170km 光속구 맞이하는 타자의 솔직고백, ...",
-          "url": "https://www.sportschosun.com/baseball/2026-12-14/202612140100084650006577",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004475129",
-          "pub_date": "Mon, 14 Dec 2026 19:39:00 +0900"
+          "title": "삼성전자, 2027년형 AI TV에 'AI 스포츠 모드' 적용…8개 종목 지원",
+          "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134811",
+          "naver_url": "http://www.efnews.co.kr/news/articleView.html?idxno=134811",
+          "pub_date": "Tue, 15 Dec 2026 16:02:00 +0900"
         },
         {
-          "title": "[포토뉴스] 한국시리즈 우승 인사 나선 삼성 선수단",
-          "url": "https://www.imaeil.com/page/view/2026121418193585723",
-          "naver_url": "https://n.news.naver.com/mnews/article/088/0001045834?sid=102",
-          "pub_date": "Mon, 14 Dec 2026 18:20:00 +0900"
+          "title": "삼성전자, 2027년형 AI TV 스포츠 모드 8개 종목 확대",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782685",
+          "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3782685",
+          "pub_date": "Tue, 15 Dec 2026 15:20:00 +0900"
         },
         {
-          "title": "[포토뉴스] '푸른 왕조 재건' 다짐하며 우승 기념 <b>배트</b> 전달",
-          "url": "https://www.imaeil.com/page/view/2026121418095914353",
-          "naver_url": "https://n.news.naver.com/mnews/article/088/0001045833?sid=102",
-          "pub_date": "Mon, 14 Dec 2026 18:12:00 +0900"
+          "title": "삼성전자, 2027년형 AI TV 'AI 스포츠 모드' 지원 종목 확대",
+          "url": "https://www.betanews.net/article/view/beta202612150021",
+          "naver_url": "https://www.betanews.net/article/view/beta202612150021",
+          "pub_date": "Tue, 15 Dec 2026 15:10:00 +0900"
         },
         {
-          "title": "김우빈 일냈다…4회 만에 3.8%→7.0% '시청률 수직상승' 시키며 여운 안...",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1736150",
-          "naver_url": "https://m.entertain.naver.com/article/445/0000498362",
-          "pub_date": "Mon, 14 Dec 2026 17:55:00 +0900"
+          "title": "삼성전자, 2027년형 AI TV 스포츠 기능 확대···축구서 8개 종목으로",
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504358",
+          "naver_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504358",
+          "pub_date": "Tue, 15 Dec 2026 15:02:00 +0900"
         },
         {
-          "title": "영정 앞에서 &quot;떽!&quot; 웃음과 추억으로 배웅한 장훈…일본 <b>야구</b>는 이렇게 ...",
-          "url": "http://www.spochoo.com/news/articleView.html?idxno=132960",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/529/0000079542",
-          "pub_date": "Mon, 14 Dec 2026 17:52:00 +0900"
+          "title": "삼성전자, 2027년형 AI TV 스포츠 모드 강화…축구부터 <b>야구</b>·골프까지 ...",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=571108",
+          "naver_url": "https://www.joongangenews.com/news/articleView.html?idxno=571108",
+          "pub_date": "Tue, 15 Dec 2026 14:00:00 +0900"
         }
       ]
     },
@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15616,
+      "api_total": 15624,
       "items": [
         {
-          "title": "<b>배트</b> 그립 잡는 법, 손이 아플 때 먼저 바꿀 세 가지",
-          "url": "https://blog.naver.com/ehdghks3920/224515819818",
-          "naver_url": "https://blog.naver.com/ehdghks3920/224515819818",
-          "pub_date": "20261214"
+          "title": "시속 80km부터 140km까지 배팅볼 머신으로 타격 연습, 당진 <b>야구</b>레슨 ....",
+          "url": "https://blog.naver.com/kmdo7629/224517195166",
+          "naver_url": "https://blog.naver.com/kmdo7629/224517195166",
+          "pub_date": "20261215"
         },
         {
-          "title": "[광진구/구의동/재활운동/재활PT]‘바른 자세’라는 착각을 넘어: 생....",
-          "url": "https://blog.naver.com/theconditioning/224515738415",
-          "naver_url": "https://blog.naver.com/theconditioning/224515738415",
-          "pub_date": "20261214"
+          "title": "<b>사회인야구</b> 입문 3-1편 – 당신의 첫 경기는?^^",
+          "url": "https://blog.naver.com/6aseball/224517067464",
+          "naver_url": "https://blog.naver.com/6aseball/224517067464",
+          "pub_date": "20261215"
         },
         {
-          "title": "영종도 겨울방학 <b>야구</b> 특강 모집｜영종 풀스윙 배팅센터 7주 완성 ....",
-          "url": "https://blog.naver.com/yeongjongfullswing/224515690589",
-          "naver_url": "https://blog.naver.com/yeongjongfullswing/224515690589",
-          "pub_date": "20261214"
+          "title": "글로벌 호른빔 시장 : 출처 (유기농, 일반 농산물), 시장 규모",
+          "url": "https://blog.naver.com/globalresearch/224512786912",
+          "naver_url": "https://blog.naver.com/globalresearch/224512786912",
+          "pub_date": "20261215"
         },
         {
-          "title": "롤링스 워크호스 배팅장갑 양손착용 WH22BG",
-          "url": "https://blog.naver.com/zfemgeos407125_ei/224514921016",
-          "naver_url": "https://blog.naver.com/zfemgeos407125_ei/224514921016",
-          "pub_date": "20261214"
+          "title": "인천 <b>야구</b>레슨｜똑같이 훈련하는데 왜 실력 차이가 벌어질까? <b>야구</b>....",
+          "url": "https://blog.naver.com/k_taeng93/224504622749",
+          "naver_url": "https://blog.naver.com/k_taeng93/224504622749",
+          "pub_date": "20261215"
         },
         {
-          "title": "2026.11.24 임성민, ‘나의 인생을 위해서 도전하라’ 기업 강연…도전....",
-          "url": "https://blog.naver.com/ruthkim88/224515473287",
-          "naver_url": "https://blog.naver.com/ruthkim88/224515473287",
-          "pub_date": "20261214"
+          "title": "[온기다온TV_신곡뉴스]",
+          "url": "https://blog.naver.com/golden-poop/224516469716",
+          "naver_url": "https://blog.naver.com/golden-poop/224516469716",
+          "pub_date": "20261215"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797244919,
+  "updated_at": 1797321499,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797244919,
-  "shopping_updated_at": 1797244921,
-  "reference_updated_at": 1797244927
+  "trend_updated_at": 1797321499,
+  "shopping_updated_at": 1797321501,
+  "reference_updated_at": 1797321506
 }
