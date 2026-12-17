@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15641,
+      "api_total": 15645,
       "items": [
+        {
+          "title": "K-풋볼, 열정적인 라이프스타일이 되다",
+          "url": "https://blog.naver.com/slamkss01/224520726008",
+          "naver_url": "https://blog.naver.com/slamkss01/224520726008",
+          "pub_date": "20261217"
+        },
+        {
+          "title": "마스터아카데미",
+          "url": "https://blog.naver.com/chachaming0413/224520716850",
+          "naver_url": "https://blog.naver.com/chachaming0413/224520716850",
+          "pub_date": "20261217"
+        },
+        {
+          "title": "KBO, 왜 굳이 소년원에 1,500만 원 상당의 티볼 세트를 기부할까? 이번 ....",
+          "url": "https://blog.naver.com/baseball_pain/224520575649",
+          "naver_url": "https://blog.naver.com/baseball_pain/224520575649",
+          "pub_date": "20261217"
+        },
         {
           "title": "누구는 100만 원 받고 누구는 토해내는 이유? ① 연말정산 초간단 정....",
           "url": "https://blog.naver.com/overdoer/224520338237",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/azy56aty/224520320147",
           "naver_url": "https://blog.naver.com/azy56aty/224520320147",
           "pub_date": "20261217"
-        },
-        {
-          "title": "2026년 7~8월 <b>야구</b> 일지",
-          "url": "https://blog.naver.com/ooookai/224520297059",
-          "naver_url": "https://blog.naver.com/ooookai/224520297059",
-          "pub_date": "20261217"
-        },
-        {
-          "title": "인천 유소년 <b>야구</b>레슨｜초등학교 때 <b>야구</b>를 잘했던 선수가 사라지....",
-          "url": "https://blog.naver.com/k_taeng93/224504641245",
-          "naver_url": "https://blog.naver.com/k_taeng93/224504641245",
-          "pub_date": "20261217"
-        },
-        {
-          "title": "넥스코 산업용 온풍기 휴대가 최대 장점인것 같아요",
-          "url": "https://blog.naver.com/016700_/224519442246",
-          "naver_url": "https://blog.naver.com/016700_/224519442246",
-          "pub_date": "20261217"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797497550,
+  "updated_at": 1797521464,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797497550,
-  "shopping_updated_at": 1797497551,
-  "reference_updated_at": 1797497556
+  "trend_updated_at": 1797521464,
+  "shopping_updated_at": 1797521466,
+  "reference_updated_at": 1797521473
 }
