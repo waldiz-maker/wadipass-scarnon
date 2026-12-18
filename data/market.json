@@ -63,7 +63,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 29.96
+          "ratio": 31.62
         }
       ]
     },
@@ -123,7 +123,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.99
+          "ratio": 2.1
         }
       ]
     },
@@ -191,12 +191,12 @@
   "trend_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 51.4,
+    "recent_3m_avg": 51.9,
     "previous_3m_avg": 64.1,
-    "delta_pct": -19.8,
+    "delta_pct": -19.0,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 30.0,
+    "latest_ratio": 31.6,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
@@ -259,7 +259,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 25.12
+          "ratio": 27.74
         }
       ]
     },
@@ -319,7 +319,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 2.54
+          "ratio": 2.92
         }
       ]
     },
@@ -387,12 +387,12 @@
   "shopping_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 44.9,
+    "recent_3m_avg": 45.7,
     "previous_3m_avg": 60.5,
-    "delta_pct": -25.8,
+    "delta_pct": -24.5,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 25.1,
+    "latest_ratio": 27.7,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
@@ -400,13 +400,13 @@
     "top_age": {
       "group": "40",
       "label": "40대",
-      "index": 73.7,
+      "index": 74.8,
       "period_count": 4
     },
     "top_gender": {
       "group": "m",
       "label": "남성",
-      "index": 73.6,
+      "index": 75.0,
       "period_count": 4
     }
   },
@@ -415,25 +415,25 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-16",
-    "period_end": "2026-12-17",
+    "period_start": "2026-09-17",
+    "period_end": "2026-12-18",
     "rows": [
       {
         "group": "40",
         "label": "40대",
-        "index": 73.7,
+        "index": 74.8,
         "period_count": 4
       },
       {
         "group": "50",
         "label": "50대",
-        "index": 25.9,
+        "index": 26.9,
         "period_count": 4
       },
       {
         "group": "10",
         "label": "10대",
-        "index": 19.6,
+        "index": 19.7,
         "period_count": 4
       },
       {
@@ -458,7 +458,7 @@
     "top": {
       "group": "40",
       "label": "40대",
-      "index": 73.7,
+      "index": 74.8,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -468,26 +468,26 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-16",
-    "period_end": "2026-12-17",
+    "period_start": "2026-09-17",
+    "period_end": "2026-12-18",
     "rows": [
       {
         "group": "m",
         "label": "남성",
-        "index": 73.6,
+        "index": 75.0,
         "period_count": 4
       },
       {
         "group": "f",
         "label": "여성",
-        "index": 26.9,
+        "index": 27.1,
         "period_count": 4
       }
     ],
     "top": {
       "group": "m",
       "label": "남성",
-      "index": 73.6,
+      "index": 75.0,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86928,
+      "api_total": 86929,
       "items": [
+        {
+          "title": "[오피셜]특급 에이스 떠난 NC, 최고 152km 알렉산더 영입…보장액 70만 달...",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1741411",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/445/0000499343",
+          "pub_date": "Fri, 18 Dec 2026 11:29:00 +0900"
+        },
         {
           "title": "&quot;이정후·SF, 서로를 위해 헤어져야&quot; 연인까지 비유→美 담당 기자는 트...",
           "url": "https://www.starnewskorea.com/sports/2026/12/18/2026121806204340947",
@@ -527,12 +533,6 @@
           "url": "https://www.mydaily.co.kr/page/view/2026121714324121786",
           "naver_url": "https://m.sports.naver.com/kbaseball/article/117/0004133992",
           "pub_date": "Thu, 17 Dec 2026 14:36:00 +0900"
-        },
-        {
-          "title": "소년원 찾은 허구연 총재·이만수 전 감독…KBO, 전국 소년원에 티볼세...",
-          "url": "https://www.sportsseoul.com/news/read/1657231?ref=naver",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/468/0001288393",
-          "pub_date": "Thu, 17 Dec 2026 14:18:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15645,
+      "api_total": 15647,
       "items": [
+        {
+          "title": "인천 <b>야구</b>레슨｜<b>야구</b>는 팔로 하는 운동이 아니다! 모든 포지션에서 ....",
+          "url": "https://blog.naver.com/k_taeng93/224504653815",
+          "naver_url": "https://blog.naver.com/k_taeng93/224504653815",
+          "pub_date": "20261218"
+        },
+        {
+          "title": "미즈노 JPX ONE 맥스 드라이버 시타 후기와 특징 정리",
+          "url": "https://blog.naver.com/simba7856/224521274402",
+          "naver_url": "https://blog.naver.com/simba7856/224521274402",
+          "pub_date": "20261218"
+        },
         {
           "title": "김해<b>야구</b>레슨, 인사이드와 아웃사이드 스윙을 구분하고 계신가요?",
           "url": "https://blog.naver.com/yg-yoon-coach/224521158449",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/chachaming0413/224520716850",
           "naver_url": "https://blog.naver.com/chachaming0413/224520716850",
           "pub_date": "20261217"
-        },
-        {
-          "title": "KBO, 왜 굳이 소년원에 1,500만 원 상당의 티볼 세트를 기부할까? 이번 ....",
-          "url": "https://blog.naver.com/baseball_pain/224520575649",
-          "naver_url": "https://blog.naver.com/baseball_pain/224520575649",
-          "pub_date": "20261217"
-        },
-        {
-          "title": "누구는 100만 원 받고 누구는 토해내는 이유? ① 연말정산 초간단 정....",
-          "url": "https://blog.naver.com/overdoer/224520338237",
-          "naver_url": "https://blog.naver.com/overdoer/224520338237",
-          "pub_date": "20261217"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797549659,
+  "updated_at": 1797561188,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797549659,
-  "shopping_updated_at": 1797549661,
-  "reference_updated_at": 1797549667
+  "trend_updated_at": 1797561188,
+  "shopping_updated_at": 1797561190,
+  "reference_updated_at": 1797561196
 }
