@@ -585,6 +585,18 @@
       "api_total": 15651,
       "items": [
         {
+          "title": "2스트라이크 타격 접근법, 삼진이 느는 <b>사회인</b> 타자가 먼저 바꿀 세 ....",
+          "url": "https://blog.naver.com/ehdghks3920/224522207823",
+          "naver_url": "https://blog.naver.com/ehdghks3920/224522207823",
+          "pub_date": "20261218"
+        },
+        {
+          "title": "스톰 지투 부스터 <b>알로이 배트</b> 크리스마스 에디션 | 미인증 고반발....",
+          "url": "https://blog.naver.com/ih_yeo0123/224522077787",
+          "naver_url": "https://blog.naver.com/ih_yeo0123/224522077787",
+          "pub_date": "20261218"
+        },
+        {
           "title": "면스윙이 만들어지지 않는 이유, 스윙을 시작하는 손의 움직임",
           "url": "https://blog.naver.com/dltkdalsu/224521872237",
           "naver_url": "https://blog.naver.com/dltkdalsu/224521872237",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/ck2463/224521579251",
           "naver_url": "https://blog.naver.com/ck2463/224521579251",
           "pub_date": "20261218"
-        },
-        {
-          "title": "2026.12.16 ‘동물농장’ 이윤주 작가, ‘직장인들’ 안용진 작가 등 ....",
-          "url": "https://blog.naver.com/ruthkim88/224521439867",
-          "naver_url": "https://blog.naver.com/ruthkim88/224521439867",
-          "pub_date": "20261218"
-        },
-        {
-          "title": "인천 <b>야구</b>레슨｜<b>야구</b>는 팔로 하는 운동이 아니다! 모든 포지션에서 ....",
-          "url": "https://blog.naver.com/k_taeng93/224504653815",
-          "naver_url": "https://blog.naver.com/k_taeng93/224504653815",
-          "pub_date": "20261218"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797583546,
+  "updated_at": 1797607830,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797583546,
-  "shopping_updated_at": 1797583548,
-  "reference_updated_at": 1797583554
+  "trend_updated_at": 1797607830,
+  "shopping_updated_at": 1797607831,
+  "reference_updated_at": 1797607838
 }
