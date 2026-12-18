@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86934,
+      "api_total": 86935,
       "items": [
+        {
+          "title": "MLB 67홈런 최지만 “한국서도 한 방 보여줄 것”",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/19/C3B4X4MQK5BKBNFBV4XZKONGAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/023/0004016290",
+          "pub_date": "Sat, 19 Dec 2026 00:36:00 +0900"
+        },
         {
           "title": "유효주 “골프와 함께 즐겁게 살고 싶어요”",
           "url": "https://www.viva100.com/article/20261218500782",
@@ -527,12 +533,6 @@
           "url": "https://www.jemin.com/news/articleView.html?idxno=852858",
           "naver_url": "https://www.jemin.com/news/articleView.html?idxno=852858",
           "pub_date": "Fri, 18 Dec 2026 15:20:00 +0900"
-        },
-        {
-          "title": "[오피셜]마이너 ERA 7.50 아빌라도 대박 났다…4점대 ERA 알렉산더도 뚜...",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1741657",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/445/0000499365",
-          "pub_date": "Fri, 18 Dec 2026 12:44:00 +0900"
         }
       ]
     },
@@ -585,6 +585,12 @@
       "api_total": 15651,
       "items": [
         {
+          "title": "<b>야구</b>화, 그냥 운동화 신으면 안 될까?",
+          "url": "https://blog.naver.com/selmons13/224522294436",
+          "naver_url": "https://blog.naver.com/selmons13/224522294436",
+          "pub_date": "20261219"
+        },
+        {
           "title": "2스트라이크 타격 접근법, 삼진이 느는 <b>사회인</b> 타자가 먼저 바꿀 세 ....",
           "url": "https://blog.naver.com/ehdghks3920/224522207823",
           "naver_url": "https://blog.naver.com/ehdghks3920/224522207823",
@@ -607,18 +613,12 @@
           "url": "https://blog.naver.com/aqraz985231/224521840248",
           "naver_url": "https://blog.naver.com/aqraz985231/224521840248",
           "pub_date": "20261218"
-        },
-        {
-          "title": "비시즌 <b>야구</b> 장비 점검, <b>배트</b> 그립·글러브 관리·<b>야구</b> 가방 고르는 ....",
-          "url": "https://blog.naver.com/ck2463/224521579251",
-          "naver_url": "https://blog.naver.com/ck2463/224521579251",
-          "pub_date": "20261218"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797607830,
+  "updated_at": 1797624099,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797607830,
-  "shopping_updated_at": 1797607831,
-  "reference_updated_at": 1797607838
+  "trend_updated_at": 1797624099,
+  "shopping_updated_at": 1797624100,
+  "reference_updated_at": 1797624106
 }
