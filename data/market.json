@@ -585,6 +585,12 @@
       "api_total": 15651,
       "items": [
         {
+          "title": "춘천 <b>야구</b> 부상 한의원, 어깨·팔꿈치·허벅지가 아프면 어떻게 치료....",
+          "url": "https://blog.naver.com/doctorpark33/224522240738",
+          "naver_url": "https://blog.naver.com/doctorpark33/224522240738",
+          "pub_date": "20261219"
+        },
+        {
           "title": "<b>야구</b>화, 그냥 운동화 신으면 안 될까?",
           "url": "https://blog.naver.com/selmons13/224522294436",
           "naver_url": "https://blog.naver.com/selmons13/224522294436",
@@ -607,18 +613,12 @@
           "url": "https://blog.naver.com/dltkdalsu/224521872237",
           "naver_url": "https://blog.naver.com/dltkdalsu/224521872237",
           "pub_date": "20261218"
-        },
-        {
-          "title": "<b>사회인 야구</b> 외야수 플라이볼 타구 판단 포구 송구 기본기 입문 가....",
-          "url": "https://blog.naver.com/aqraz985231/224521840248",
-          "naver_url": "https://blog.naver.com/aqraz985231/224521840248",
-          "pub_date": "20261218"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797624099,
+  "updated_at": 1797637164,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797624099,
-  "shopping_updated_at": 1797624100,
-  "reference_updated_at": 1797624106
+  "trend_updated_at": 1797637164,
+  "shopping_updated_at": 1797637166,
+  "reference_updated_at": 1797637178
 }
