@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86936,
+      "api_total": 86942,
       "items": [
         {
-          "title": "&quot;도영이는 팬 덕분에 살어야&quot; 슈퍼스타 돼도 여전한 김도영, 모교 기부...",
-          "url": "https://www.starnewskorea.com/sports/2026/12/19/2026121910305352155",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/108/0003496407",
-          "pub_date": "Sat, 19 Dec 2026 11:01:00 +0900"
+          "title": "김우빈, 드라마 기프트 <b>야구</b>장서 근황",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612190129",
+          "naver_url": "https://www.bntnews.co.kr/article/view/bnt202612190129",
+          "pub_date": "Sat, 19 Dec 2026 16:54:00 +0900"
         },
         {
-          "title": "MLB 67홈런 최지만 “한국서도 한 방 보여줄 것”",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/19/C3B4X4MQK5BKBNFBV4XZKONGAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/023/0004016290",
-          "pub_date": "Sat, 19 Dec 2026 00:36:00 +0900"
+          "title": "김우빈, 드라마 기프트 5화 <b>야구</b>장 현장",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304890",
+          "naver_url": "https://www.topstarnews.net/news/articleView.html?idxno=16304890",
+          "pub_date": "Sat, 19 Dec 2026 16:46:00 +0900"
         },
         {
-          "title": "유효주 “골프와 함께 즐겁게 살고 싶어요”",
-          "url": "https://www.viva100.com/article/20261218500782",
-          "naver_url": "https://www.viva100.com/article/20261218500782",
-          "pub_date": "Fri, 18 Dec 2026 17:16:00 +0900"
+          "title": "삼성, 160㎞ 강속구 우완 마타 영입… 페덱 공백 메울까",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295689&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/047/0002540082",
+          "pub_date": "Sat, 19 Dec 2026 13:52:00 +0900"
         },
         {
-          "title": "이수그룹, 류현진재단과 '아름다운 동행'···봉사부터 스포츠 지원까...",
-          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646229",
-          "naver_url": "https://www.seoulfn.com/news/articleView.html?idxno=646229",
-          "pub_date": "Fri, 18 Dec 2026 15:46:00 +0900"
+          "title": "“팬 여러분께 받은 사랑을 연고지의 어린이들에게 꼭 돌려주고 싶었다...",
+          "url": "https://www.mydaily.co.kr/page/view/2026121912323986962",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/117/0004134427",
+          "pub_date": "Sat, 19 Dec 2026 13:00:00 +0900"
         },
         {
-          "title": "KBO, 2027년도 공인 <b>배트</b> 신청 접수... 2027년 1월 4일부터 단계별 진행",
-          "url": "https://www.starnewskorea.com/sports/2026/12/18/2026121815172115636",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/108/0003496274",
-          "pub_date": "Fri, 18 Dec 2026 15:25:00 +0900"
+          "title": "‘8홈런·ERA 0.61’ 텍사스 20살 투타겸업 유망주, 벌써 김도영과 美 평...",
+          "url": "http://www.osen.co.kr/article/G1112925190",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/109/0005655234",
+          "pub_date": "Sat, 19 Dec 2026 12:11:00 +0900"
         }
       ]
     },
@@ -582,7 +582,7 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15654,
+      "api_total": 15652,
       "items": [
         {
           "title": "인천 <b>야구</b>레슨｜힘 빼고 던져! 힘 빼고 쳐! 도대체 어디에 힘을 빼라....",
@@ -618,7 +618,7 @@
     }
   ],
   "errors": {},
-  "updated_at": 1797647960,
+  "updated_at": 1797669255,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797647960,
-  "shopping_updated_at": 1797647962,
-  "reference_updated_at": 1797647967
+  "trend_updated_at": 1797669255,
+  "shopping_updated_at": 1797669257,
+  "reference_updated_at": 1797669262
 }
