@@ -63,7 +63,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 31.62
+          "ratio": 33.2
         }
       ]
     },
@@ -123,7 +123,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 2.1
+          "ratio": 2.17
         }
       ]
     },
@@ -183,7 +183,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.08
+          "ratio": 1.17
         }
       ]
     }
@@ -191,12 +191,12 @@
   "trend_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 51.9,
+    "recent_3m_avg": 52.5,
     "previous_3m_avg": 64.1,
-    "delta_pct": -19.0,
+    "delta_pct": -18.1,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 31.6,
+    "latest_ratio": 33.2,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
@@ -259,7 +259,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 27.74
+          "ratio": 28.73
         }
       ]
     },
@@ -379,7 +379,7 @@
         },
         {
           "period": "2026-12-01",
-          "ratio": 1.29
+          "ratio": 1.38
         }
       ]
     }
@@ -387,12 +387,12 @@
   "shopping_summary": {
     "primary_keyword": "야구배트",
     "state": "최근 관심 감소",
-    "recent_3m_avg": 45.7,
+    "recent_3m_avg": 46.1,
     "previous_3m_avg": 60.5,
-    "delta_pct": -24.5,
+    "delta_pct": -23.8,
     "latest_period": "2026-12-01",
     "latest_keyword": "야구배트",
-    "latest_ratio": 27.7,
+    "latest_ratio": 28.7,
     "peak_period": "2026-05-01",
     "peak_ratio": 100.0,
     "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
@@ -400,13 +400,13 @@
     "top_age": {
       "group": "40",
       "label": "40대",
-      "index": 74.8,
+      "index": 75.1,
       "period_count": 4
     },
     "top_gender": {
       "group": "m",
       "label": "남성",
-      "index": 75.0,
+      "index": 75.5,
       "period_count": 4
     }
   },
@@ -415,25 +415,25 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-17",
-    "period_end": "2026-12-18",
+    "period_start": "2026-09-18",
+    "period_end": "2026-12-19",
     "rows": [
       {
         "group": "40",
         "label": "40대",
-        "index": 74.8,
+        "index": 75.1,
         "period_count": 4
       },
       {
         "group": "50",
         "label": "50대",
-        "index": 26.9,
+        "index": 27.2,
         "period_count": 4
       },
       {
         "group": "10",
         "label": "10대",
-        "index": 19.7,
+        "index": 20.0,
         "period_count": 4
       },
       {
@@ -458,7 +458,7 @@
     "top": {
       "group": "40",
       "label": "40대",
-      "index": 74.8,
+      "index": 75.1,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -468,26 +468,26 @@
     "keyword": "야구배트",
     "category_id": "50000007",
     "category_name": "스포츠/레저",
-    "period_start": "2026-09-17",
-    "period_end": "2026-12-18",
+    "period_start": "2026-09-18",
+    "period_end": "2026-12-19",
     "rows": [
       {
         "group": "m",
         "label": "남성",
-        "index": 75.0,
+        "index": 75.5,
         "period_count": 4
       },
       {
         "group": "f",
         "label": "여성",
-        "index": 27.1,
+        "index": 27.2,
         "period_count": 4
       }
     ],
     "top": {
       "group": "m",
       "label": "남성",
-      "index": 75.0,
+      "index": 75.5,
       "period_count": 4
     },
     "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86935,
+      "api_total": 86936,
       "items": [
+        {
+          "title": "&quot;도영이는 팬 덕분에 살어야&quot; 슈퍼스타 돼도 여전한 김도영, 모교 기부...",
+          "url": "https://www.starnewskorea.com/sports/2026/12/19/2026121910305352155",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/108/0003496407",
+          "pub_date": "Sat, 19 Dec 2026 11:01:00 +0900"
+        },
         {
           "title": "MLB 67홈런 최지만 “한국서도 한 방 보여줄 것”",
           "url": "https://www.chosun.com/sports/baseball/2026/12/19/C3B4X4MQK5BKBNFBV4XZKONGAY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -527,12 +533,6 @@
           "url": "https://www.starnewskorea.com/sports/2026/12/18/2026121815172115636",
           "naver_url": "https://m.sports.naver.com/kbaseball/article/108/0003496274",
           "pub_date": "Fri, 18 Dec 2026 15:25:00 +0900"
-        },
-        {
-          "title": "'2026시즌 MVP' KIA 김도영, 광주 어린이들에게 특별한 선물…<b>야구</b>용품 ...",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852858",
-          "naver_url": "https://www.jemin.com/news/articleView.html?idxno=852858",
-          "pub_date": "Fri, 18 Dec 2026 15:20:00 +0900"
         }
       ]
     },
@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15651,
+      "api_total": 15654,
       "items": [
+        {
+          "title": "인천 <b>야구</b>레슨｜힘 빼고 던져! 힘 빼고 쳐! 도대체 어디에 힘을 빼라....",
+          "url": "https://blog.naver.com/k_taeng93/224504663162",
+          "naver_url": "https://blog.naver.com/k_taeng93/224504663162",
+          "pub_date": "20261219"
+        },
+        {
+          "title": "추운 날 어디 갈까?｜2,000원으로 즐기는 부산 실내 데이트, 보성매직....",
+          "url": "https://blog.naver.com/kthss0000/224522514429",
+          "naver_url": "https://blog.naver.com/kthss0000/224522514429",
+          "pub_date": "20261219"
+        },
+        {
+          "title": "<b>야구</b>트로피 제작 투수 100승과 16시즌의 기록을 담은 원목 트로피",
+          "url": "https://blog.naver.com/peri7303/224520665654",
+          "naver_url": "https://blog.naver.com/peri7303/224520665654",
+          "pub_date": "20261219"
+        },
         {
           "title": "춘천 <b>야구</b> 부상 한의원, 어깨·팔꿈치·허벅지가 아프면 어떻게 치료....",
           "url": "https://blog.naver.com/doctorpark33/224522240738",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/selmons13/224522294436",
           "naver_url": "https://blog.naver.com/selmons13/224522294436",
           "pub_date": "20261219"
-        },
-        {
-          "title": "2스트라이크 타격 접근법, 삼진이 느는 <b>사회인</b> 타자가 먼저 바꿀 세 ....",
-          "url": "https://blog.naver.com/ehdghks3920/224522207823",
-          "naver_url": "https://blog.naver.com/ehdghks3920/224522207823",
-          "pub_date": "20261218"
-        },
-        {
-          "title": "스톰 지투 부스터 <b>알로이 배트</b> 크리스마스 에디션 | 미인증 고반발....",
-          "url": "https://blog.naver.com/ih_yeo0123/224522077787",
-          "naver_url": "https://blog.naver.com/ih_yeo0123/224522077787",
-          "pub_date": "20261218"
-        },
-        {
-          "title": "면스윙이 만들어지지 않는 이유, 스윙을 시작하는 손의 움직임",
-          "url": "https://blog.naver.com/dltkdalsu/224521872237",
-          "naver_url": "https://blog.naver.com/dltkdalsu/224521872237",
-          "pub_date": "20261218"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797637164,
+  "updated_at": 1797647960,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797637164,
-  "shopping_updated_at": 1797637166,
-  "reference_updated_at": 1797637178
+  "trend_updated_at": 1797647960,
+  "shopping_updated_at": 1797647962,
+  "reference_updated_at": 1797647967
 }
