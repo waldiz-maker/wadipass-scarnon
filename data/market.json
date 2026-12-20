@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15661,
+      "api_total": 15665,
       "items": [
+        {
+          "title": "[크몽] 2027년 스포츠윤리 기출문제 핵심 요약자료 무료 제공, 생활스....",
+          "url": "https://blog.naver.com/santalsm/224524581116",
+          "naver_url": "https://blog.naver.com/santalsm/224524581116",
+          "pub_date": "20261221"
+        },
+        {
+          "title": "김해<b>사회인야구</b>레슨, 타격할 때 힘이 제대로 전달되지 않는 이유",
+          "url": "https://blog.naver.com/yg-yoon-coach/224524565782",
+          "naver_url": "https://blog.naver.com/yg-yoon-coach/224524565782",
+          "pub_date": "20261221"
+        },
+        {
+          "title": "중고 알루미늄 <b>야구</b><b>배트</b> 고르기: 거래 전 확인할 다섯 가지",
+          "url": "https://blog.naver.com/mesita/224524557547",
+          "naver_url": "https://blog.naver.com/mesita/224524557547",
+          "pub_date": "20261221"
+        },
         {
           "title": "웨이트레이드 <b>알로이배트</b> 쿠바스킨 풀 알루미늄 <b>야구</b><b>배트</b> 밀리터리",
           "url": "https://blog.naver.com/jinejtu17708_vw/224523544725",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/hms3913/224524271507",
           "naver_url": "https://blog.naver.com/hms3913/224524271507",
           "pub_date": "20261220"
-        },
-        {
-          "title": "웨이트레이드 2026 불도끼 네이비 실사용 후기 | 가볍게 잘 도는 미들....",
-          "url": "https://blog.naver.com/ih_yeo0123/224524189897",
-          "naver_url": "https://blog.naver.com/ih_yeo0123/224524189897",
-          "pub_date": "20261220"
-        },
-        {
-          "title": "<b>야구</b> 타격 레그킥, 높이보다 착지 타이밍이 먼저입니다 | 남양주 심....",
-          "url": "https://blog.naver.com/ehdghks3920/224523967934",
-          "naver_url": "https://blog.naver.com/ehdghks3920/224523967934",
-          "pub_date": "20261220"
-        },
-        {
-          "title": "삼성라이온즈 V9 우승 감동, 대구 언론사 방문과 2027시즌 2연패 각오",
-          "url": "https://blog.naver.com/amazing_jeju/224523638919",
-          "naver_url": "https://blog.naver.com/amazing_jeju/224523638919",
-          "pub_date": "20261220"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797796265,
+  "updated_at": 1797807519,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797796265,
-  "shopping_updated_at": 1797796266,
-  "reference_updated_at": 1797796272
+  "trend_updated_at": 1797807519,
+  "shopping_updated_at": 1797807522,
+  "reference_updated_at": 1797807527
 }
