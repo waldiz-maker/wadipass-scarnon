@@ -502,8 +502,20 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86943,
+      "api_total": 86944,
       "items": [
+        {
+          "title": "고예지 치어리더 ‘양손에 <b>야구 배트</b>’ [MK포토]",
+          "url": "https://www.mk.co.kr/article/12238712",
+          "naver_url": "https://m.sports.naver.com/basketball/article/410/0001150708",
+          "pub_date": "Sun, 20 Dec 2026 17:28:00 +0900"
+        },
+        {
+          "title": "우리 오래 보자! ‘힐리어드 재계약 촉구남’ KT 안현민 “도움 못 줘서...",
+          "url": "https://www.sportsseoul.com/news/read/1657713?ref=naver",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/468/0001288899",
+          "pub_date": "Sun, 20 Dec 2026 14:44:00 +0900"
+        },
         {
           "title": "KBO, 2027년 공인 <b>배트</b> 내년 1월 신청 접수 받는다",
           "url": "https://www.mk.co.kr/article/12238425",
@@ -521,18 +533,6 @@
           "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304890",
           "naver_url": "https://www.topstarnews.net/news/articleView.html?idxno=16304890",
           "pub_date": "Sat, 19 Dec 2026 16:46:00 +0900"
-        },
-        {
-          "title": "삼성, 160㎞ 강속구 우완 마타 영입… 페덱 공백 메울까",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295689&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/047/0002540082",
-          "pub_date": "Sat, 19 Dec 2026 13:52:00 +0900"
-        },
-        {
-          "title": "“팬 여러분께 받은 사랑을 연고지의 어린이들에게 꼭 돌려주고 싶었다...",
-          "url": "https://www.mydaily.co.kr/page/view/2026121912323986962",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/117/0004134427",
-          "pub_date": "Sat, 19 Dec 2026 13:00:00 +0900"
         }
       ]
     },
@@ -582,8 +582,14 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15659,
+      "api_total": 15660,
       "items": [
+        {
+          "title": "<b>야구</b> 타격 레그킥, 높이보다 착지 타이밍이 먼저입니다 | 남양주 심....",
+          "url": "https://blog.naver.com/ehdghks3920/224523967934",
+          "naver_url": "https://blog.naver.com/ehdghks3920/224523967934",
+          "pub_date": "20261220"
+        },
         {
           "title": "삼성라이온즈 V9 우승 감동, 대구 언론사 방문과 2027시즌 2연패 각오",
           "url": "https://blog.naver.com/amazing_jeju/224523638919",
@@ -607,18 +613,12 @@
           "url": "https://blog.naver.com/yiwijcuaq133402_ar/224523606709",
           "naver_url": "https://blog.naver.com/yiwijcuaq133402_ar/224523606709",
           "pub_date": "20261220"
-        },
-        {
-          "title": "[버튼커스텀] <b>야구</b>글러브 끈 수리 끈교체작업 이야기",
-          "url": "https://blog.naver.com/button_order/224523651300",
-          "naver_url": "https://blog.naver.com/button_order/224523651300",
-          "pub_date": "20261220"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797744409,
+  "updated_at": 1797764390,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797744409,
-  "shopping_updated_at": 1797744411,
-  "reference_updated_at": 1797744416
+  "trend_updated_at": 1797764390,
+  "shopping_updated_at": 1797764391,
+  "reference_updated_at": 1797764396
 }
