@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15660,
+      "api_total": 15661,
       "items": [
+        {
+          "title": "웨이트레이드 <b>알로이배트</b> 쿠바스킨 풀 알루미늄 <b>야구</b><b>배트</b> 밀리터리",
+          "url": "https://blog.naver.com/jinejtu17708_vw/224523544725",
+          "naver_url": "https://blog.naver.com/jinejtu17708_vw/224523544725",
+          "pub_date": "20261220"
+        },
+        {
+          "title": "[울산 울주] &quot;제가 사람을 죽였습니다&quot; 파출소 단골의 헛소리를 믿은....",
+          "url": "https://blog.naver.com/hms3913/224524271507",
+          "naver_url": "https://blog.naver.com/hms3913/224524271507",
+          "pub_date": "20261220"
+        },
+        {
+          "title": "웨이트레이드 2026 불도끼 네이비 실사용 후기 | 가볍게 잘 도는 미들....",
+          "url": "https://blog.naver.com/ih_yeo0123/224524189897",
+          "naver_url": "https://blog.naver.com/ih_yeo0123/224524189897",
+          "pub_date": "20261220"
+        },
         {
           "title": "<b>야구</b> 타격 레그킥, 높이보다 착지 타이밍이 먼저입니다 | 남양주 심....",
           "url": "https://blog.naver.com/ehdghks3920/224523967934",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/amazing_jeju/224523638919",
           "naver_url": "https://blog.naver.com/amazing_jeju/224523638919",
           "pub_date": "20261220"
-        },
-        {
-          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
-          "url": "https://blog.naver.com/button_order/224523674391",
-          "naver_url": "https://blog.naver.com/button_order/224523674391",
-          "pub_date": "20261220"
-        },
-        {
-          "title": "대구 <b>사회인야구</b> 초보 입문, 장비부터 사지 말고 이것부터 챙기세요",
-          "url": "https://blog.naver.com/lgoodl78/224523702802",
-          "naver_url": "https://blog.naver.com/lgoodl78/224523702802",
-          "pub_date": "20261220"
-        },
-        {
-          "title": "프로모릭스 임팩트 알루미늄 <b>야구</b><b>배트</b>, 블랙",
-          "url": "https://blog.naver.com/yiwijcuaq133402_ar/224523606709",
-          "naver_url": "https://blog.naver.com/yiwijcuaq133402_ar/224523606709",
-          "pub_date": "20261220"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797764390,
+  "updated_at": 1797782378,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797764390,
-  "shopping_updated_at": 1797764391,
-  "reference_updated_at": 1797764396
+  "trend_updated_at": 1797782378,
+  "shopping_updated_at": 1797782380,
+  "reference_updated_at": 1797782385
 }
