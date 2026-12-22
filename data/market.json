@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86957,
+      "api_total": 86958,
       "items": [
+        {
+          "title": "&quot;하와이 우승 여행? 거절합니다&quot; 1600억에 자극 받았나? 400명이 떠났는...",
+          "url": "https://www.sportschosun.com/baseball/2026-12-22/202612230100132060009898",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004477450",
+          "pub_date": "Wed, 23 Dec 2026 00:21:00 +0900"
+        },
         {
           "title": "이봉련, 김우빈과 대립하더니…子차빈 꿈 지키려는 모성애 깊은 여운 (...",
           "url": "https://isplus.com/article/view/isp202612220159",
@@ -527,12 +533,6 @@
           "url": "http://www.spochoo.com/news/articleView.html?idxno=133204",
           "naver_url": "https://m.sports.naver.com/wbaseball/article/529/0000079615",
           "pub_date": "Tue, 22 Dec 2026 15:59:00 +0900"
-        },
-        {
-          "title": "이봉련, 아들 꿈 지키려던 엄마의 눈물…‘기프트’서 깊은 울림",
-          "url": "https://www.sportsworldi.com/newsView/20261222513752",
-          "naver_url": "https://m.entertain.naver.com/article/396/0000764426",
-          "pub_date": "Tue, 22 Dec 2026 15:38:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15688,
+      "api_total": 15690,
       "items": [
+        {
+          "title": "알고 보면 더 재미있는 <b>야구</b> 이야기 Vol.16 | <b>야구</b>와 철학, 인간은 자....",
+          "url": "https://blog.naver.com/y_hj93/224527211241",
+          "naver_url": "https://blog.naver.com/y_hj93/224527211241",
+          "pub_date": "20261223"
+        },
+        {
+          "title": "알고 보면 더 재미있는 <b>야구</b> 이야기 Vol.11 | <b>야구</b>의 국제 역사, 세계....",
+          "url": "https://blog.naver.com/y_hj93/224527166727",
+          "naver_url": "https://blog.naver.com/y_hj93/224527166727",
+          "pub_date": "20261222"
+        },
         {
           "title": "경기광주<b>야구</b>레슨 알아보다 태그업 베이스볼에서 1대1 개인레슨을 ....",
           "url": "https://blog.naver.com/fealat_8615/224526884869",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/rewqas11/224526717201",
           "naver_url": "https://blog.naver.com/rewqas11/224526717201",
           "pub_date": "20261222"
-        },
-        {
-          "title": "미즈노프로 투수글러브 전체 끈수리",
-          "url": "https://blog.naver.com/susanokorea/224526388949",
-          "naver_url": "https://blog.naver.com/susanokorea/224526388949",
-          "pub_date": "20261222"
-        },
-        {
-          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
-          "url": "https://blog.naver.com/button_order/224523677658",
-          "naver_url": "https://blog.naver.com/button_order/224523677658",
-          "pub_date": "20261222"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1797943101,
+  "updated_at": 1797968305,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1797943101,
-  "shopping_updated_at": 1797943104,
-  "reference_updated_at": 1797943115
+  "trend_updated_at": 1797968305,
+  "shopping_updated_at": 1797968306,
+  "reference_updated_at": 1797968311
 }
