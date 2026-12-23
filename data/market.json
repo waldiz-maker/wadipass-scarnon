@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 86975,
+      "api_total": 86979,
       "items": [
+        {
+          "title": "[슈퍼맨이 돌아왔다] 삼촌 이정후 선수에 푹 빠진 태현~ 고척돔서 보낸...",
+          "url": "https://kstar.kbs.co.kr/list_view.html?idx=417522",
+          "naver_url": "https://m.entertain.naver.com/article/438/0000082778",
+          "pub_date": "Wed, 23 Dec 2026 22:52:00 +0900"
+        },
+        {
+          "title": "&quot;네모난 찰흙이었지&quot;…'슈돌' 고우석X이정후, 둘째 공개→가족 인연",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308098",
+          "naver_url": "https://www.topstarnews.net/news/articleView.html?idxno=16308098",
+          "pub_date": "Wed, 23 Dec 2026 21:38:00 +0900"
+        },
+        {
+          "title": "'이종범 사위' 고우석, 둘째 깜짝 공개…&quot;첫째, <b>야구</b>에 관심 생겨&quot; ('슈...",
+          "url": "https://www.tvreport.co.kr/broadcast/article/1100888/",
+          "naver_url": "https://m.entertain.naver.com/article/213/0001412782",
+          "pub_date": "Wed, 23 Dec 2026 21:28:00 +0900"
+        },
+        {
+          "title": "&quot;나이가 너무 부럽다&quot;…'슈돌' 김종민, 예비아빠 되더니 고우석에 부러...",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308077",
+          "naver_url": "https://www.topstarnews.net/news/articleView.html?idxno=16308077",
+          "pub_date": "Wed, 23 Dec 2026 21:12:00 +0900"
+        },
         {
           "title": "‘슈퍼맨이 돌아왔다’ 태현, 삼촌 이정후와 <b>야구</b> 레슨",
           "url": "https://enter.etoday.co.kr/news/view/307098",
           "naver_url": "https://enter.etoday.co.kr/news/view/307098",
           "pub_date": "Wed, 23 Dec 2026 20:26:00 +0900"
-        },
-        {
-          "title": "고우석 아들 태현, 메이저리거 삼촌 이정후에 특급 <b>야구</b> 레슨",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791473",
-          "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3791473",
-          "pub_date": "Wed, 23 Dec 2026 19:30:00 +0900"
-        },
-        {
-          "title": "이정후한테 <b>야구</b> 훈수를 두네…&quot;여기에 던져야지&quot;",
-          "url": "https://www.newsis.com/view/NISX20261223_0003921224",
-          "naver_url": "https://m.entertain.naver.com/article/003/0014403680",
-          "pub_date": "Wed, 23 Dec 2026 19:05:00 +0900"
-        },
-        {
-          "title": "'도쿄돔서 류현진 울린 대만 거포, 이젠 한솥밥'… 한화, 페라자 보내고...",
-          "url": "https://www.fnnews.com/news/202612231432425961",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/014/0005623723",
-          "pub_date": "Wed, 23 Dec 2026 14:36:00 +0900"
-        },
-        {
-          "title": "'기프트' 한태하, <b>야구</b> 장갑 물고 시크한 소년미…신예의 반전 매력",
-          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149924",
-          "naver_url": "https://www.gpkorea.com/news/articleView.html?idxno=149924",
-          "pub_date": "Wed, 23 Dec 2026 12:30:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15699,
+      "api_total": 15703,
       "items": [
+        {
+          "title": "강동구 <b>야구</b>레슨 타격 | 꽉찬 바깥쪽 슬라이더를 쳐낸 타자, 심상치 ....",
+          "url": "https://blog.naver.com/rewqas11/224528600576",
+          "naver_url": "https://blog.naver.com/rewqas11/224528600576",
+          "pub_date": "20261223"
+        },
+        {
+          "title": "청주 <b>사회인 야구</b>대회 메달  맞춤제작   / 맞춤제작 / 주문제작전문",
+          "url": "https://blog.naver.com/en1115/224528481253",
+          "naver_url": "https://blog.naver.com/en1115/224528481253",
+          "pub_date": "20261223"
+        },
         {
           "title": "의외로 놓치기 쉬운 <b>야구</b> 훈련의 출발점, 반복되는 어려움을 살펴보....",
           "url": "https://blog.naver.com/sun6r/224528339909",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/wbestdoc/224528090096",
           "naver_url": "https://blog.naver.com/wbestdoc/224528090096",
           "pub_date": "20261223"
-        },
-        {
-          "title": "진천동필라테스ㅣ<b>야구</b> 선수들은 자이로토닉과 병행해요! 맨즈·가....",
-          "url": "https://blog.naver.com/onetop3816/224528031360",
-          "naver_url": "https://blog.naver.com/onetop3816/224528031360",
-          "pub_date": "20261223"
-        },
-        {
-          "title": "전주/완주 <b>야구</b>용품 전문점!가족베이스볼 동원 전주점을 소개합니....",
-          "url": "https://blog.naver.com/tjdghks966/224527886350",
-          "naver_url": "https://blog.naver.com/tjdghks966/224527886350",
-          "pub_date": "20261223"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798026690,
+  "updated_at": 1798050461,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798026690,
-  "shopping_updated_at": 1798026692,
-  "reference_updated_at": 1798026698
+  "trend_updated_at": 1798050461,
+  "shopping_updated_at": 1798050463,
+  "reference_updated_at": 1798050469
 }
