@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "last_attempt": "2026-12-22T23:57:34.103579+00:00",
-  "last_success": "2026-12-22T23:57:44.375953+00:00",
+  "last_attempt": "2026-12-23T04:43:56.553272+00:00",
+  "last_success": "2026-12-23T04:44:06.990084+00:00",
   "source": "https://docs.google.com/spreadsheets/d/1xpvAqkwiXlvmdJG_6OzCqdfmvfcNx5_fMV5KNHK45HI/gviz/tq?tqx=out:csv&sheet=responses",
   "source_tab": "responses",
   "error": null,
@@ -83,5 +83,5 @@
   "funding_count": 549,
   "refresh_seconds": 900,
   "build_mode": "github-actions-static",
-  "generated_at": "2026-12-22T23:57:51.184643+00:00"
+  "generated_at": "2026-12-23T04:44:14.503379+00:00"
 }
