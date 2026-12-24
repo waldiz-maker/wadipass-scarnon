@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15711,
+      "api_total": 15713,
       "items": [
+        {
+          "title": "[The Parallel 2026]129. 실험: 야자타임",
+          "url": "https://blog.naver.com/tjdgus3013/224529909649",
+          "naver_url": "https://blog.naver.com/tjdgus3013/224529909649",
+          "pub_date": "20261224"
+        },
+        {
+          "title": "메이쨩 &quot;MEGA WATT&quot; Day 1 라이브 후기: MEYCHAN ONE MAN LIVE 2026 &quot;MEGA WATT&quot;",
+          "url": "https://blog.naver.com/tal_chulgeun/224529907698",
+          "naver_url": "https://blog.naver.com/tal_chulgeun/224529907698",
+          "pub_date": "20261224"
+        },
         {
           "title": "수원·군포·시흥 근처 실내<b>야구</b>장｜겨울에도 1시간 15,000원",
           "url": "https://blog.naver.com/baseballview/224526555943",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/ih_yeo0123/224529318846",
           "naver_url": "https://blog.naver.com/ih_yeo0123/224529318846",
           "pub_date": "20261224"
-        },
-        {
-          "title": "날씨 걱정 없이 타격 연습할 곳을 찾다가 들여다본 태그업 베이스볼....",
-          "url": "https://blog.naver.com/continue_4070/224529214122",
-          "naver_url": "https://blog.naver.com/continue_4070/224529214122",
-          "pub_date": "20261224"
-        },
-        {
-          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
-          "url": "https://blog.naver.com/button_order/224527736592",
-          "naver_url": "https://blog.naver.com/button_order/224527736592",
-          "pub_date": "20261224"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798109719,
+  "updated_at": 1798133392,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798109719,
-  "shopping_updated_at": 1798109721,
-  "reference_updated_at": 1798109728
+  "trend_updated_at": 1798133392,
+  "shopping_updated_at": 1798133393,
+  "reference_updated_at": 1798133399
 }
