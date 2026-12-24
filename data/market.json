@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15713,
+      "api_total": 15714,
       "items": [
+        {
+          "title": "요즘 <b>야구</b>를 배우는 여성에게 필요한 건 현재 수준에 맞는 훈련, 더....",
+          "url": "https://blog.naver.com/faolupdlm7/224530038542",
+          "naver_url": "https://blog.naver.com/faolupdlm7/224530038542",
+          "pub_date": "20261225"
+        },
+        {
+          "title": "나에게 맞는 여자<b>야구</b> 레슨을 찾고 있나요? 양재역 더굳파워랩에서 ....",
+          "url": "https://blog.naver.com/l3ssdi2b6e20e/224530039159",
+          "naver_url": "https://blog.naver.com/l3ssdi2b6e20e/224530039159",
+          "pub_date": "20261225"
+        },
         {
           "title": "[The Parallel 2026]129. 실험: 야자타임",
           "url": "https://blog.naver.com/tjdgus3013/224529909649",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/baseballview/224526555943",
           "naver_url": "https://blog.naver.com/baseballview/224526555943",
           "pub_date": "20261224"
-        },
-        {
-          "title": "창동 초등학생 운동 기초체력부터 자신감까지 키우는 캥거루짐 창....",
-          "url": "https://blog.naver.com/dbswn3231/224529393241",
-          "naver_url": "https://blog.naver.com/dbswn3231/224529393241",
-          "pub_date": "20261224"
-        },
-        {
-          "title": "러펠스 스피어 울트라 실사용 후기 | <b>사회인 야구</b> 미인증 반발력 좋....",
-          "url": "https://blog.naver.com/ih_yeo0123/224529318846",
-          "naver_url": "https://blog.naver.com/ih_yeo0123/224529318846",
-          "pub_date": "20261224"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798133392,
+  "updated_at": 1798150077,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798133392,
-  "shopping_updated_at": 1798133393,
-  "reference_updated_at": 1798133399
+  "trend_updated_at": 1798150077,
+  "shopping_updated_at": 1798150080,
+  "reference_updated_at": 1798150088
 }
