@@ -502,8 +502,20 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87005,
+      "api_total": 87007,
       "items": [
+        {
+          "title": "고승민 타구 속도 9.8km/h 급상승, 전민재는 '비거리 3배' 껑충!…롯데의...",
+          "url": "https://www.xportsnews.com/article/2232161",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/311/0002093289",
+          "pub_date": "Sat, 26 Dec 2026 01:00:00 +0900"
+        },
+        {
+          "title": "2000년대생 문짝남 또 나왔다…송강·박은빈 소속사 '187cm' 신예 &quot;미친 ...",
+          "url": "https://www.tenasia.co.kr/article/2026122374684",
+          "naver_url": "https://m.entertain.naver.com/article/312/0000790467",
+          "pub_date": "Fri, 25 Dec 2026 21:00:00 +0900"
+        },
         {
           "title": "박승규·이해승·윤정빈이 왜 거기서 나와? 딩고까지 진출한 '삼뱅', 팬...",
           "url": "https://isplus.com/article/view/isp202612250021",
@@ -521,18 +533,6 @@
           "url": "http://www.osen.co.kr/article/G1112927621",
           "naver_url": "https://m.sports.naver.com/kbaseball/article/109/0005657571",
           "pub_date": "Fri, 25 Dec 2026 10:50:00 +0900"
-        },
-        {
-          "title": "넌 연봉 압수야 → 새벽 2시에 다쳐? 2026년 '황당 부상' 어워즈",
-          "url": "https://www.sportschosun.com/baseball/2026-12-25/202612250100144720010865",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004478108",
-          "pub_date": "Fri, 25 Dec 2026 09:36:00 +0900"
-        },
-        {
-          "title": "황재균, <b>야구</b>장 떠나 새로운 행보… '라디오스타'서 예능감 뽐내",
-          "url": "https://www.ikunkang.com/news/articleView.html?idxno=52061",
-          "naver_url": "https://www.ikunkang.com/news/articleView.html?idxno=52061",
-          "pub_date": "Thu, 24 Dec 2026 17:20:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15723,
+      "api_total": 15725,
       "items": [
+        {
+          "title": "데이터 레슨장으로의 첫걸음, ALB 베이스볼 아카데미 블라스트 모션 ....",
+          "url": "https://blog.naver.com/alb2026/224530698356",
+          "naver_url": "https://blog.naver.com/alb2026/224530698356",
+          "pub_date": "20261225"
+        },
+        {
+          "title": "ALB 베이스볼 아카데미 초고속 카메라 도입 | 안성·평택 투구폼·타....",
+          "url": "https://blog.naver.com/alb2026/224530683966",
+          "naver_url": "https://blog.naver.com/alb2026/224530683966",
+          "pub_date": "20261225"
+        },
         {
           "title": "강동구 <b>야구</b>레슨 투수 | 백도어 슬라이더, 패스트볼만 기다리는 타....",
           "url": "https://blog.naver.com/rewqas11/224530625595",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/jaehyun3674/224530501473",
           "naver_url": "https://blog.naver.com/jaehyun3674/224530501473",
           "pub_date": "20261225"
-        },
-        {
-          "title": "고승민 미국 드라이브라인 비거리 +62% 폭증! 30경기 정지·43년 만의 0....",
-          "url": "https://blog.naver.com/ohnowtech/224530458895",
-          "naver_url": "https://blog.naver.com/ohnowtech/224530458895",
-          "pub_date": "20261225"
-        },
-        {
-          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
-          "url": "https://blog.naver.com/button_order/224527724082",
-          "naver_url": "https://blog.naver.com/button_order/224527724082",
-          "pub_date": "20261225"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798190995,
+  "updated_at": 1798217156,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798190995,
-  "shopping_updated_at": 1798190997,
-  "reference_updated_at": 1798191003
+  "trend_updated_at": 1798217156,
+  "shopping_updated_at": 1798217158,
+  "reference_updated_at": 1798217163
 }
