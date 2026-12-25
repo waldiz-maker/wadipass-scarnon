@@ -502,8 +502,20 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87003,
+      "api_total": 87005,
       "items": [
+        {
+          "title": "박승규·이해승·윤정빈이 왜 거기서 나와? 딩고까지 진출한 '삼뱅', 팬...",
+          "url": "https://isplus.com/article/view/isp202612250021",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/241/0003548326",
+          "pub_date": "Fri, 25 Dec 2026 13:07:00 +0900"
+        },
+        {
+          "title": "[스포츠JOB아먹기(260) 백덕열] 공정한 경쟁 설계, KBO 운영팀이 하는 일",
+          "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501422",
+          "naver_url": "https://www.newsq.co.kr/news/articleView.html?idxno=501422",
+          "pub_date": "Fri, 25 Dec 2026 12:48:00 +0900"
+        },
         {
           "title": "'꼴찌-꼴찌' 롯데 수비만 문제였나, 사라진 홈런은?…'FA 0입'이지만, '허...",
           "url": "http://www.osen.co.kr/article/G1112927621",
@@ -521,18 +533,6 @@
           "url": "https://www.ikunkang.com/news/articleView.html?idxno=52061",
           "naver_url": "https://www.ikunkang.com/news/articleView.html?idxno=52061",
           "pub_date": "Thu, 24 Dec 2026 17:20:00 +0900"
-        },
-        {
-          "title": "'시민이 만드는 대구 <b>야구</b>'… 대구근대역사관, 전시회 소장품 공개 수집",
-          "url": "https://www.hankookilbo.com/news/article/A2026122409270005890?did=NA",
-          "naver_url": "https://n.news.naver.com/mnews/article/469/0000973486?sid=102",
-          "pub_date": "Thu, 24 Dec 2026 16:31:00 +0900"
-        },
-        {
-          "title": "운동 문턱 낮춘 더 가까운 생활체육 '뉴스포츠'가 뜬다",
-          "url": "https://www.k-health.com/news/articleView.html?idxno=103095",
-          "naver_url": "https://www.k-health.com/news/articleView.html?idxno=103095",
-          "pub_date": "Thu, 24 Dec 2026 14:34:00 +0900"
         }
       ]
     },
@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15716,
+      "api_total": 15723,
       "items": [
         {
-          "title": "동계훈련 때 안 다치고 버티려면? <b>야구</b>선수·<b>사회인 야구</b> 회복 용품 ....",
-          "url": "https://blog.naver.com/ck2463/224530190901",
-          "naver_url": "https://blog.naver.com/ck2463/224530190901",
+          "title": "강동구 <b>야구</b>레슨 투수 | 백도어 슬라이더, 패스트볼만 기다리는 타....",
+          "url": "https://blog.naver.com/rewqas11/224530625595",
+          "naver_url": "https://blog.naver.com/rewqas11/224530625595",
           "pub_date": "20261225"
         },
         {
-          "title": "[버튼커스텀] <b>야구</b>글러브 끈 수리 끈교체작업 이야기",
-          "url": "https://blog.naver.com/button_order/224523667136",
-          "naver_url": "https://blog.naver.com/button_order/224523667136",
+          "title": "아이에게 <b>야구</b>를 처음 알려주고 싶다면 경기광주유소년<b>야구</b> 태그업....",
+          "url": "https://blog.naver.com/wagon9659/224530540533",
+          "naver_url": "https://blog.naver.com/wagon9659/224530540533",
           "pub_date": "20261225"
         },
         {
-          "title": "나에게 맞는 여자<b>야구</b> 레슨을 찾고 있나요? 양재역 더굳파워랩에서 ....",
-          "url": "https://blog.naver.com/l3ssdi2b6e20e/224530039159",
-          "naver_url": "https://blog.naver.com/l3ssdi2b6e20e/224530039159",
+          "title": "⚾ 김현아 선수가 선물한 희망! 한국 여자 <b>야구</b>의 현실과 꿈나무 지....",
+          "url": "https://blog.naver.com/jaehyun3674/224530501473",
+          "naver_url": "https://blog.naver.com/jaehyun3674/224530501473",
           "pub_date": "20261225"
         },
         {
-          "title": "요즘 <b>야구</b>를 배우는 여성에게 필요한 건 현재 수준에 맞는 훈련, 더....",
-          "url": "https://blog.naver.com/faolupdlm7/224530038542",
-          "naver_url": "https://blog.naver.com/faolupdlm7/224530038542",
+          "title": "고승민 미국 드라이브라인 비거리 +62% 폭증! 30경기 정지·43년 만의 0....",
+          "url": "https://blog.naver.com/ohnowtech/224530458895",
+          "naver_url": "https://blog.naver.com/ohnowtech/224530458895",
           "pub_date": "20261225"
         },
         {
-          "title": "[The Parallel 2026]129. 실험: 야자타임",
-          "url": "https://blog.naver.com/tjdgus3013/224529909649",
-          "naver_url": "https://blog.naver.com/tjdgus3013/224529909649",
-          "pub_date": "20261224"
+          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
+          "url": "https://blog.naver.com/button_order/224527724082",
+          "naver_url": "https://blog.naver.com/button_order/224527724082",
+          "pub_date": "20261225"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798165840,
+  "updated_at": 1798190995,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798165840,
-  "shopping_updated_at": 1798165841,
-  "reference_updated_at": 1798165848
+  "trend_updated_at": 1798190995,
+  "shopping_updated_at": 1798190997,
+  "reference_updated_at": 1798191003
 }
