@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87011,
+      "api_total": 87012,
       "items": [
+        {
+          "title": "&quot;MLB 첫 일본인 세이브왕 가능성&quot; 美 주목 시작! 'ERA 0.17' 필승조 이상...",
+          "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815530",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/139/0002257883",
+          "pub_date": "Sat, 26 Dec 2026 18:06:00 +0900"
+        },
         {
           "title": "장훈 통산 3천85안타 기념, 일본<b>야구</b>전당박물관 추모 전시",
           "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309908",
@@ -527,12 +533,6 @@
           "url": "https://www.sportschosun.com/baseball/2026-12-26/202612260100148610011174",
           "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004478378",
           "pub_date": "Sat, 26 Dec 2026 05:25:00 +0900"
-        },
-        {
-          "title": "고승민 타구 속도 9.8km/h 급상승, 전민재는 '비거리 3배' 껑충!…롯데의...",
-          "url": "https://www.xportsnews.com/article/2232161",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/311/0002093289",
-          "pub_date": "Sat, 26 Dec 2026 01:00:00 +0900"
         }
       ]
     },
@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15731,
+      "api_total": 15734,
       "items": [
+        {
+          "title": "<b>야구</b> 배팅 잘하는 법, 공이 <b>배트</b>에 잘 안 맞는 이유 4가지와 연습 방....",
+          "url": "https://blog.naver.com/bbb6142/224531893305",
+          "naver_url": "https://blog.naver.com/bbb6142/224531893305",
+          "pub_date": "20261226"
+        },
+        {
+          "title": "대니얼 카너먼의 『생각에 관한 생각』",
+          "url": "https://blog.naver.com/simm2200/224531836851",
+          "naver_url": "https://blog.naver.com/simm2200/224531836851",
+          "pub_date": "20261226"
+        },
+        {
+          "title": "BMC 타자 투피스 암가드 내돈내산 한 달 넘게 써본 솔직한 후기",
+          "url": "https://blog.naver.com/lqmlzrcx94556_sz/224531592130",
+          "naver_url": "https://blog.naver.com/lqmlzrcx94556_sz/224531592130",
+          "pub_date": "20261226"
+        },
         {
           "title": "경기광주유소년<b>야구</b>를 알아보며 먼저 생각한 건 꾸준히 다닐 수 있....",
           "url": "https://blog.naver.com/male_7236/224531534596",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/nefdhlk755857_dh/224531224901",
           "naver_url": "https://blog.naver.com/nefdhlk755857_dh/224531224901",
           "pub_date": "20261226"
-        },
-        {
-          "title": "<b>야구</b>, 타석에서 체중을 자연스럽게 옮기고 싶습니까?",
-          "url": "https://blog.naver.com/lifesourceengineer/224530546735",
-          "naver_url": "https://blog.naver.com/lifesourceengineer/224530546735",
-          "pub_date": "20261226"
-        },
-        {
-          "title": "2027 프로<b>야구</b> 일정·순위부터 FA, <b>야구</b> 드라마 너의 그라운드까지 한....",
-          "url": "https://blog.naver.com/husband1y/224531360391",
-          "naver_url": "https://blog.naver.com/husband1y/224531360391",
-          "pub_date": "20261226"
-        },
-        {
-          "title": "다산 <b>야구</b>레슨, 수업에서는 무엇을 어떤 순서로 배우나요 | 남양주 ....",
-          "url": "https://blog.naver.com/ehdghks3920/224531324067",
-          "naver_url": "https://blog.naver.com/ehdghks3920/224531324067",
-          "pub_date": "20261226"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798272194,
+  "updated_at": 1798296750,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798272194,
-  "shopping_updated_at": 1798272196,
-  "reference_updated_at": 1798272202
+  "trend_updated_at": 1798296750,
+  "shopping_updated_at": 1798296752,
+  "reference_updated_at": 1798296758
 }
