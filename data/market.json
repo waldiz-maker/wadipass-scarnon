@@ -502,8 +502,14 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87012,
+      "api_total": 87013,
       "items": [
+        {
+          "title": "일본<b>야구</b>전당박물관, 'NPB 통산 최다 안타' 故 장훈 기린다…도쿄돔서 ...",
+          "url": "http://www.stoo.com/article.php?aid=110565556670",
+          "naver_url": "http://www.stoo.com/article.php?aid=110565556670",
+          "pub_date": "Sun, 27 Dec 2026 00:08:00 +0900"
+        },
         {
           "title": "&quot;MLB 첫 일본인 세이브왕 가능성&quot; 美 주목 시작! 'ERA 0.17' 필승조 이상...",
           "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815530",
@@ -527,12 +533,6 @@
           "url": "https://www.bntnews.co.kr/article/view/bnt202612260073",
           "naver_url": "https://www.bntnews.co.kr/article/view/bnt202612260073",
           "pub_date": "Sat, 26 Dec 2026 09:50:00 +0900"
-        },
-        {
-          "title": "'압도적 1위→방출' KIA 냉정했다, 1607억 강타자 공백 채울까…&quot;파워는...",
-          "url": "https://www.sportschosun.com/baseball/2026-12-26/202612260100148610011174",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004478378",
-          "pub_date": "Sat, 26 Dec 2026 05:25:00 +0900"
         }
       ]
     },
@@ -582,8 +582,20 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15734,
+      "api_total": 15736,
       "items": [
+        {
+          "title": "[Special Episode]02. 한 해의 마무리 회담",
+          "url": "https://blog.naver.com/tjdgus3013/224532009873",
+          "naver_url": "https://blog.naver.com/tjdgus3013/224532009873",
+          "pub_date": "20261227"
+        },
+        {
+          "title": "고티 Gotti",
+          "url": "https://blog.naver.com/myjsopark/224532006522",
+          "naver_url": "https://blog.naver.com/myjsopark/224532006522",
+          "pub_date": "20261227"
+        },
         {
           "title": "<b>야구</b> 배팅 잘하는 법, 공이 <b>배트</b>에 잘 안 맞는 이유 4가지와 연습 방....",
           "url": "https://blog.naver.com/bbb6142/224531893305",
@@ -601,24 +613,12 @@
           "url": "https://blog.naver.com/lqmlzrcx94556_sz/224531592130",
           "naver_url": "https://blog.naver.com/lqmlzrcx94556_sz/224531592130",
           "pub_date": "20261226"
-        },
-        {
-          "title": "경기광주유소년<b>야구</b>를 알아보며 먼저 생각한 건 꾸준히 다닐 수 있....",
-          "url": "https://blog.naver.com/male_7236/224531534596",
-          "naver_url": "https://blog.naver.com/male_7236/224531534596",
-          "pub_date": "20261226"
-        },
-        {
-          "title": "<b>배트</b>트랙 연습용 <b>야구</b> 타석 매트 배팅 훈련 타격 미끄럼방지, 1세트,....",
-          "url": "https://blog.naver.com/nefdhlk755857_dh/224531224901",
-          "naver_url": "https://blog.naver.com/nefdhlk755857_dh/224531224901",
-          "pub_date": "20261226"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798296750,
+  "updated_at": 1798312452,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798296750,
-  "shopping_updated_at": 1798296752,
-  "reference_updated_at": 1798296758
+  "trend_updated_at": 1798312452,
+  "shopping_updated_at": 1798312453,
+  "reference_updated_at": 1798312459
 }
