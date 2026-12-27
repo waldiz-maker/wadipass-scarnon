@@ -502,8 +502,26 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87025,
+      "api_total": 87028,
       "items": [
+        {
+          "title": "드라마 기프트, <b>야구</b> 성장 서사",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311308",
+          "naver_url": "https://www.topstarnews.net/news/articleView.html?idxno=16311308",
+          "pub_date": "Mon, 28 Dec 2026 01:42:00 +0900"
+        },
+        {
+          "title": "&quot;밥 못 먹고 잠도 못 자고, 죽을 뻔했다&quot; 방출 선수의 충격 고백, 왜 사...",
+          "url": "http://www.osen.co.kr/article/G1112928817",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/109/0005658784",
+          "pub_date": "Mon, 28 Dec 2026 01:18:00 +0900"
+        },
+        {
+          "title": "[스브스夜] '런닝맨' 류현진-이대호와 '제2회 스토브리그' 레이스···류...",
+          "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326784&plink=ORI&cooper=NAVER",
+          "naver_url": "https://m.entertain.naver.com/article/416/0000328989",
+          "pub_date": "Mon, 28 Dec 2026 00:53:00 +0900"
+        },
         {
           "title": "기프트 임채환 첫 득점…김우빈이 발견한 숨은 가능성",
           "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639441",
@@ -515,24 +533,6 @@
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793698",
           "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3793698",
           "pub_date": "Sun, 27 Dec 2026 20:30:00 +0900"
-        },
-        {
-          "title": "&quot;달려드는 개를 피하려다..&quot; 맙소사, LA다저스 유망주의 충격적 시즌아...",
-          "url": "https://www.sportschosun.com/baseball/2026-12-27/202612270100157210011799",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004478798",
-          "pub_date": "Sun, 27 Dec 2026 20:08:00 +0900"
-        },
-        {
-          "title": "류현진, 촬영 중 마이크 아웃 시도...&quot;장난 보이면 카메라 밖으로 나갈...",
-          "url": "https://www.xportsnews.com/article/2232842",
-          "naver_url": "https://m.entertain.naver.com/article/311/0002093731",
-          "pub_date": "Sun, 27 Dec 2026 19:10:00 +0900"
-        },
-        {
-          "title": "지석진, 괘씸죄에 100→30원 연봉 삭감…김종국은 1500원 계약",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=792904",
-          "naver_url": "https://www.slist.kr/news/articleView.html?idxno=792904",
-          "pub_date": "Sun, 27 Dec 2026 18:46:00 +0900"
         }
       ]
     },
@@ -582,8 +582,14 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15748,
+      "api_total": 15747,
       "items": [
+        {
+          "title": "모리모토 연식구 연식 시합구 <b>야구</b>공",
+          "url": "https://blog.naver.com/vaxbqfon766482_av/224532378870",
+          "naver_url": "https://blog.naver.com/vaxbqfon766482_av/224532378870",
+          "pub_date": "20261228"
+        },
         {
           "title": "슈퍼스킨 국내생산 <b>야구</b> 암가드 싱글형 성인용",
           "url": "https://blog.naver.com/wxuptozlr26950_cg/224532041274",
@@ -607,18 +613,12 @@
           "url": "https://blog.naver.com/soulfreej2h/224532685161",
           "naver_url": "https://blog.naver.com/soulfreej2h/224532685161",
           "pub_date": "20261227"
-        },
-        {
-          "title": "박지훈 LG 이적! 박동원 보상선수로 간 4할·24도루 유틸리티, 잠실 단....",
-          "url": "https://blog.naver.com/fromjace/224532625065",
-          "naver_url": "https://blog.naver.com/fromjace/224532625065",
-          "pub_date": "20261227"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798386066,
+  "updated_at": 1798401639,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798386066,
-  "shopping_updated_at": 1798386068,
-  "reference_updated_at": 1798386074
+  "trend_updated_at": 1798401639,
+  "shopping_updated_at": 1798401641,
+  "reference_updated_at": 1798401646
 }
