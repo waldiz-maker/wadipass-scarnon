@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87020,
+      "api_total": 87025,
       "items": [
         {
-          "title": "'기프트' 박성현-김시온, 바뀐 등급카드 주인공일까...김우빈 전략은?",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=792899",
-          "naver_url": "https://www.slist.kr/news/articleView.html?idxno=792899",
-          "pub_date": "Sun, 27 Dec 2026 17:12:00 +0900"
+          "title": "기프트 임채환 첫 득점…김우빈이 발견한 숨은 가능성",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639441",
+          "naver_url": "https://www.cbci.co.kr/news/articleView.html?idxno=639441",
+          "pub_date": "Mon, 28 Dec 2026 00:00:00 +0900"
         },
         {
-          "title": "'기프트' 시청률 6.0% 동시간대 1위…오늘 8회 반전·엔플라잉 OST로 화력...",
-          "url": "https://www.ajunews.com/view/20261227154041038",
-          "naver_url": "https://www.ajunews.com/view/20261227154041038",
-          "pub_date": "Sun, 27 Dec 2026 16:10:00 +0900"
+          "title": "'기프트' 김우빈, 주말리그 최종전 앞두고 파격 승부수",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793698",
+          "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3793698",
+          "pub_date": "Sun, 27 Dec 2026 20:30:00 +0900"
         },
         {
-          "title": "'기프트' 김우빈, 박성현·김시온 등급 변화 포착…새 승부수",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6399469",
-          "naver_url": "https://m.entertain.naver.com/article/421/0009366584",
-          "pub_date": "Sun, 27 Dec 2026 15:35:00 +0900"
+          "title": "&quot;달려드는 개를 피하려다..&quot; 맙소사, LA다저스 유망주의 충격적 시즌아...",
+          "url": "https://www.sportschosun.com/baseball/2026-12-27/202612270100157210011799",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/076/0004478798",
+          "pub_date": "Sun, 27 Dec 2026 20:08:00 +0900"
         },
         {
-          "title": "'기프트' 김우빈, 기존 틀 깨는 전략 향방",
-          "url": "https://www.bntnews.co.kr/article/view/bnt202612270041",
-          "naver_url": "https://www.bntnews.co.kr/article/view/bnt202612270041",
-          "pub_date": "Sun, 27 Dec 2026 13:22:00 +0900"
+          "title": "류현진, 촬영 중 마이크 아웃 시도...&quot;장난 보이면 카메라 밖으로 나갈...",
+          "url": "https://www.xportsnews.com/article/2232842",
+          "naver_url": "https://m.entertain.naver.com/article/311/0002093731",
+          "pub_date": "Sun, 27 Dec 2026 19:10:00 +0900"
         },
         {
-          "title": "김우빈, 이번엔 박성현·김시온 숨은 재능 찾았다 (기프트)",
-          "url": "https://sports.donga.com/ent/article/all/20261227/135270631/1",
-          "naver_url": "https://m.entertain.naver.com/article/382/0001312605",
-          "pub_date": "Sun, 27 Dec 2026 13:11:00 +0900"
+          "title": "지석진, 괘씸죄에 100→30원 연봉 삭감…김종국은 1500원 계약",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=792904",
+          "naver_url": "https://www.slist.kr/news/articleView.html?idxno=792904",
+          "pub_date": "Sun, 27 Dec 2026 18:46:00 +0900"
         }
       ]
     },
@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15746,
+      "api_total": 15748,
       "items": [
+        {
+          "title": "슈퍼스킨 국내생산 <b>야구</b> 암가드 싱글형 성인용",
+          "url": "https://blog.naver.com/wxuptozlr26950_cg/224532041274",
+          "naver_url": "https://blog.naver.com/wxuptozlr26950_cg/224532041274",
+          "pub_date": "20261227"
+        },
+        {
+          "title": "TPX 다이너스티 <b>배트</b> 캡수리",
+          "url": "https://blog.naver.com/misterbaseball/224532793619",
+          "naver_url": "https://blog.naver.com/misterbaseball/224532793619",
+          "pub_date": "20261227"
+        },
+        {
+          "title": "수원·군포·시흥 근처 실내<b>야구</b>장｜글러브·<b>배트</b>·공 무료 대여",
+          "url": "https://blog.naver.com/baseballview/224526621310",
+          "naver_url": "https://blog.naver.com/baseballview/224526621310",
+          "pub_date": "20261227"
+        },
         {
           "title": "사야인 2026시즌 결산, 몸은 예전 같지 않아도 <b>야구</b>는 여전히 재미있....",
           "url": "https://blog.naver.com/soulfreej2h/224532685161",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/fromjace/224532625065",
           "naver_url": "https://blog.naver.com/fromjace/224532625065",
           "pub_date": "20261227"
-        },
-        {
-          "title": "<b>사회인야구</b> <b>배트</b> 추천, 러펠스 스피어 엣지가 올해 유독 핫했던 이....",
-          "url": "https://blog.naver.com/misonim18/224532618482",
-          "naver_url": "https://blog.naver.com/misonim18/224532618482",
-          "pub_date": "20261227"
-        },
-        {
-          "title": "40대 남자 취미 추천, <b>사회인야구</b>부터 축구와 골프까지 즐기는 운동 ....",
-          "url": "https://blog.naver.com/joy10pet/224532575886",
-          "naver_url": "https://blog.naver.com/joy10pet/224532575886",
-          "pub_date": "20261227"
-        },
-        {
-          "title": "<b>사회인야구</b> 실내 배팅장 대관료 비교와 겨울 레슨 팁",
-          "url": "https://blog.naver.com/souhohoho/224531266936",
-          "naver_url": "https://blog.naver.com/souhohoho/224531266936",
-          "pub_date": "20261227"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798361106,
+  "updated_at": 1798386066,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798361106,
-  "shopping_updated_at": 1798361107,
-  "reference_updated_at": 1798361112
+  "trend_updated_at": 1798386066,
+  "shopping_updated_at": 1798386068,
+  "reference_updated_at": 1798386074
 }
