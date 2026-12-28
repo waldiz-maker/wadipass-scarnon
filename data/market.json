@@ -502,37 +502,37 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87038,
+      "api_total": 87042,
       "items": [
+        {
+          "title": "<b>야구</b>는 끝나도 인생의 <b>야구</b>는 끝나지 않는다 : <b>야구</b>를 통해 할 수 있는...",
+          "url": "https://www.ngonews.kr/news/articleView.html?idxno=247291",
+          "naver_url": "https://www.ngonews.kr/news/articleView.html?idxno=247291",
+          "pub_date": "Mon, 28 Dec 2026 21:38:00 +0900"
+        },
+        {
+          "title": "&quot;홈런 치고 너무 기뻐하지 마라&quot; 日 레전드가 예비 빅리거들에게 알려준...",
+          "url": "https://isplus.com/article/view/isp202612280069",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/241/0003548625",
+          "pub_date": "Mon, 28 Dec 2026 15:23:00 +0900"
+        },
+        {
+          "title": "승승장구 김우빈…'기프트' 8.1%, 최고 기록 경신 [시청률]",
+          "url": "http://www.tvdaily.co.kr/read.php3?aid=17984366711815104002",
+          "naver_url": "https://m.entertain.naver.com/article/440/0000057943",
+          "pub_date": "Mon, 28 Dec 2026 14:55:00 +0900"
+        },
+        {
+          "title": "보장액 고작 50만 달러, 옵션만 30만 달러…한화 페어차일드 '팀 퍼스트...",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1755241",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/445/0000502398",
+          "pub_date": "Mon, 28 Dec 2026 13:42:00 +0900"
+        },
         {
           "title": "‘기프트’ 김우빈, 원칙 깨고 대타 카드 꺼냈다…8.1% 자체 최고 경신",
           "url": "https://www.wikitree.co.kr/articles/1186957",
           "naver_url": "https://www.wikitree.co.kr/articles/1186957",
           "pub_date": "Mon, 28 Dec 2026 12:46:00 +0900"
-        },
-        {
-          "title": "7대 5 짜릿한 역전승…‘기프트’ 전 채널 동시간대 1위",
-          "url": "https://sports.donga.com/ent/article/all/20261228/135275478/1",
-          "naver_url": "https://m.entertain.naver.com/article/382/0001312756",
-          "pub_date": "Mon, 28 Dec 2026 11:54:00 +0900"
-        },
-        {
-          "title": "이정후 산타됐다 '훈훈한 연말'…장애어린이위해 푸르메재단에 2490만 원...",
-          "url": "https://www.mydaily.co.kr/page/view/2026122810260952789",
-          "naver_url": "https://m.sports.naver.com/wbaseball/article/117/0004136471",
-          "pub_date": "Mon, 28 Dec 2026 10:27:00 +0900"
-        },
-        {
-          "title": "'기프트' 김우빈, 원칙 깨고 저등급 선수 투입해 우승...시청률 자체 최...",
-          "url": "https://www.ize.co.kr/news/articleView.html?idxno=83927",
-          "naver_url": "https://m.entertain.naver.com/article/465/0000021944",
-          "pub_date": "Mon, 28 Dec 2026 08:52:00 +0900"
-        },
-        {
-          "title": "[공식] 김우빈 '기프트', 터졌다..시청률 8% 돌파",
-          "url": "https://www.starnewskorea.com/star/2026/12/28/2026122808432872006",
-          "naver_url": "https://m.entertain.naver.com/article/108/0003498373",
-          "pub_date": "Mon, 28 Dec 2026 08:47:00 +0900"
         }
       ]
     },
@@ -582,43 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15751,
+      "api_total": 15483,
       "items": [
         {
-          "title": "호평동 <b>야구</b>레슨, 원포인트와 정기 레슨 고르는 기준 세 가지 | 남양....",
-          "url": "https://blog.naver.com/ehdghks3920/224533677662",
-          "naver_url": "https://blog.naver.com/ehdghks3920/224533677662",
+          "title": "사야친 <b>알로이 배트</b> 실사용 후기 | <b>사회인 야구</b> 미들탑 밸런스 풀 알....",
+          "url": "https://blog.naver.com/ih_yeo0123/224534367929",
+          "naver_url": "https://blog.naver.com/ih_yeo0123/224534367929",
           "pub_date": "20261228"
         },
         {
-          "title": "미즈노<b>야구</b>화 입문자 장비 선택, <b>야구</b>화와 장비 확인 순서",
-          "url": "https://blog.naver.com/kim6352p/224533663505",
-          "naver_url": "https://blog.naver.com/kim6352p/224533663505",
+          "title": "[<b>야구</b> 하는 한의사의 <b>야구</b> 통증 이야기] ④ <b>야구</b>하다 접질린 발목, ....",
+          "url": "https://blog.naver.com/better365sp/224534313553",
+          "naver_url": "https://blog.naver.com/better365sp/224534313553",
           "pub_date": "20261228"
         },
         {
-          "title": "<b>야구</b> 연습용 공, 뭘 사야 할까? 경식구·연식구·안전구 용도별 고르....",
-          "url": "https://blog.naver.com/ck2463/224533658334",
-          "naver_url": "https://blog.naver.com/ck2463/224533658334",
+          "title": "후쿠오카 4회차 - 2일차",
+          "url": "https://blog.naver.com/kimjh3041/224532970449",
+          "naver_url": "https://blog.naver.com/kimjh3041/224532970449",
           "pub_date": "20261228"
         },
         {
-          "title": "'냉부해' 손종원, 최현석 꺾고 챔피언 등극..금 10돈·청소기 품에 안....",
-          "url": "https://blog.naver.com/wonogi/224532765267",
-          "naver_url": "https://blog.naver.com/wonogi/224532765267",
+          "title": "<b>사회인야구</b> 처음 시작할 때 준비물, 초보자가 꼭 챙겨야 할 <b>야구</b>용....",
+          "url": "https://blog.naver.com/bbb6142/224533763125",
+          "naver_url": "https://blog.naver.com/bbb6142/224533763125",
           "pub_date": "20261228"
         },
         {
-          "title": "인천 <b>야구</b>레슨｜힘은 좋은데 왜 공은 느릴까? <b>야구</b>선수에게 근력과 ....",
-          "url": "https://blog.naver.com/k_taeng93/224506639823",
-          "naver_url": "https://blog.naver.com/k_taeng93/224506639823",
+          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
+          "url": "https://blog.naver.com/button_order/224527727337",
+          "naver_url": "https://blog.naver.com/button_order/224527727337",
           "pub_date": "20261228"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798430412,
+  "updated_at": 1798462462,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798430412,
-  "shopping_updated_at": 1798430414,
-  "reference_updated_at": 1798430421
+  "trend_updated_at": 1798462462,
+  "shopping_updated_at": 1798462463,
+  "reference_updated_at": 1798462469
 }
