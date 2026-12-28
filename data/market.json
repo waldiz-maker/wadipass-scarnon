@@ -502,8 +502,20 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87042,
+      "api_total": 87044,
       "items": [
+        {
+          "title": "&quot;강백호표 파워 스윙, ML에서도 통할 것&quot;…美ML스카우트가 분석한 韓빅...",
+          "url": "https://www.sportschosun.com/baseball/2026-12-29/202612290100164170012292",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/076/0004479122",
+          "pub_date": "Tue, 29 Dec 2026 01:11:00 +0900"
+        },
+        {
+          "title": "“한국<b>야구</b>는 K팝 스타일…관중석은 거대한 공연장”",
+          "url": "https://www.joongang.co.kr/article/25491428",
+          "naver_url": "https://m.sports.naver.com/kbaseball/article/025/0003575724",
+          "pub_date": "Tue, 29 Dec 2026 00:01:00 +0900"
+        },
         {
           "title": "<b>야구</b>는 끝나도 인생의 <b>야구</b>는 끝나지 않는다 : <b>야구</b>를 통해 할 수 있는...",
           "url": "https://www.ngonews.kr/news/articleView.html?idxno=247291",
@@ -521,18 +533,6 @@
           "url": "http://www.tvdaily.co.kr/read.php3?aid=17984366711815104002",
           "naver_url": "https://m.entertain.naver.com/article/440/0000057943",
           "pub_date": "Mon, 28 Dec 2026 14:55:00 +0900"
-        },
-        {
-          "title": "보장액 고작 50만 달러, 옵션만 30만 달러…한화 페어차일드 '팀 퍼스트...",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1755241",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/445/0000502398",
-          "pub_date": "Mon, 28 Dec 2026 13:42:00 +0900"
-        },
-        {
-          "title": "‘기프트’ 김우빈, 원칙 깨고 대타 카드 꺼냈다…8.1% 자체 최고 경신",
-          "url": "https://www.wikitree.co.kr/articles/1186957",
-          "naver_url": "https://www.wikitree.co.kr/articles/1186957",
-          "pub_date": "Mon, 28 Dec 2026 12:46:00 +0900"
         }
       ]
     },
@@ -582,8 +582,26 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15483,
+      "api_total": 15482,
       "items": [
+        {
+          "title": "추천 러펠스 프로미싱 2.0 올라운드 글러브 오가웹 블랙화이트 선택 ....",
+          "url": "https://sukeid.tistory.com/1330",
+          "naver_url": "https://sukeid.tistory.com/1330",
+          "pub_date": "20261229"
+        },
+        {
+          "title": "나이스 피칭! 양천구 실내 투구연습장 전체 대관 1시간 25,000원",
+          "url": "https://blog.naver.com/onevuna67/224534580244",
+          "naver_url": "https://blog.naver.com/onevuna67/224534580244",
+          "pub_date": "20261228"
+        },
+        {
+          "title": "나는 솔로 27기 출연자 정리｜남녀 12명 나이·직업·사진·최종커플·....",
+          "url": "https://developerjin.tistory.com/342",
+          "naver_url": "https://developerjin.tistory.com/342",
+          "pub_date": "20261228"
+        },
         {
           "title": "사야친 <b>알로이 배트</b> 실사용 후기 | <b>사회인 야구</b> 미들탑 밸런스 풀 알....",
           "url": "https://blog.naver.com/ih_yeo0123/224534367929",
@@ -595,30 +613,12 @@
           "url": "https://blog.naver.com/better365sp/224534313553",
           "naver_url": "https://blog.naver.com/better365sp/224534313553",
           "pub_date": "20261228"
-        },
-        {
-          "title": "후쿠오카 4회차 - 2일차",
-          "url": "https://blog.naver.com/kimjh3041/224532970449",
-          "naver_url": "https://blog.naver.com/kimjh3041/224532970449",
-          "pub_date": "20261228"
-        },
-        {
-          "title": "<b>사회인야구</b> 처음 시작할 때 준비물, 초보자가 꼭 챙겨야 할 <b>야구</b>용....",
-          "url": "https://blog.naver.com/bbb6142/224533763125",
-          "naver_url": "https://blog.naver.com/bbb6142/224533763125",
-          "pub_date": "20261228"
-        },
-        {
-          "title": "버튼커스텀 알루미늄 <b>배트</b>캡 엔드캡 수리",
-          "url": "https://blog.naver.com/button_order/224527727337",
-          "naver_url": "https://blog.naver.com/button_order/224527727337",
-          "pub_date": "20261228"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798462462,
+  "updated_at": 1798499273,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -627,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798462462,
-  "shopping_updated_at": 1798462463,
-  "reference_updated_at": 1798462469
+  "trend_updated_at": 1798499273,
+  "shopping_updated_at": 1798499275,
+  "reference_updated_at": 1798499280
 }
