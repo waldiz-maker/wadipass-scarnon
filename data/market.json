@@ -6,11 +6,403 @@
     "알로이 배트",
     "사회인야구 배트"
   ],
-  "trend": [],
-  "trend_summary": {},
-  "shopping_trend": [],
+  "trend": [
+    {
+      "title": "야구배트",
+      "keywords": [
+        "야구배트"
+      ],
+      "data": [
+        {
+          "period": "2025-12-01",
+          "ratio": 78.61
+        },
+        {
+          "period": "2026-01-01",
+          "ratio": 53.82
+        },
+        {
+          "period": "2026-02-01",
+          "ratio": 49.29
+        },
+        {
+          "period": "2026-03-01",
+          "ratio": 69.92
+        },
+        {
+          "period": "2026-04-01",
+          "ratio": 83.04
+        },
+        {
+          "period": "2026-05-01",
+          "ratio": 100.0
+        },
+        {
+          "period": "2026-06-01",
+          "ratio": 85.49
+        },
+        {
+          "period": "2026-07-01",
+          "ratio": 67.33
+        },
+        {
+          "period": "2026-08-01",
+          "ratio": 57.6
+        },
+        {
+          "period": "2026-09-01",
+          "ratio": 67.47
+        },
+        {
+          "period": "2026-10-01",
+          "ratio": 66.36
+        },
+        {
+          "period": "2026-11-01",
+          "ratio": 57.85
+        },
+        {
+          "period": "2026-12-01",
+          "ratio": 56.0
+        }
+      ]
+    },
+    {
+      "title": "알로이 배트",
+      "keywords": [
+        "알로이 배트"
+      ],
+      "data": [
+        {
+          "period": "2025-12-01",
+          "ratio": 5.61
+        },
+        {
+          "period": "2026-01-01",
+          "ratio": 4.76
+        },
+        {
+          "period": "2026-02-01",
+          "ratio": 4.82
+        },
+        {
+          "period": "2026-03-01",
+          "ratio": 6.86
+        },
+        {
+          "period": "2026-04-01",
+          "ratio": 8.49
+        },
+        {
+          "period": "2026-05-01",
+          "ratio": 8.62
+        },
+        {
+          "period": "2026-06-01",
+          "ratio": 8.11
+        },
+        {
+          "period": "2026-07-01",
+          "ratio": 5.89
+        },
+        {
+          "period": "2026-08-01",
+          "ratio": 4.37
+        },
+        {
+          "period": "2026-09-01",
+          "ratio": 5.5
+        },
+        {
+          "period": "2026-10-01",
+          "ratio": 5.54
+        },
+        {
+          "period": "2026-11-01",
+          "ratio": 4.0
+        },
+        {
+          "period": "2026-12-01",
+          "ratio": 3.65
+        }
+      ]
+    },
+    {
+      "title": "사회인야구 배트",
+      "keywords": [
+        "사회인야구 배트"
+      ],
+      "data": [
+        {
+          "period": "2025-12-01",
+          "ratio": 2.81
+        },
+        {
+          "period": "2026-01-01",
+          "ratio": 2.73
+        },
+        {
+          "period": "2026-02-01",
+          "ratio": 4.27
+        },
+        {
+          "period": "2026-03-01",
+          "ratio": 7.29
+        },
+        {
+          "period": "2026-04-01",
+          "ratio": 7.81
+        },
+        {
+          "period": "2026-05-01",
+          "ratio": 6.79
+        },
+        {
+          "period": "2026-06-01",
+          "ratio": 5.42
+        },
+        {
+          "period": "2026-07-01",
+          "ratio": 3.45
+        },
+        {
+          "period": "2026-08-01",
+          "ratio": 3.25
+        },
+        {
+          "period": "2026-09-01",
+          "ratio": 3.58
+        },
+        {
+          "period": "2026-10-01",
+          "ratio": 4.96
+        },
+        {
+          "period": "2026-11-01",
+          "ratio": 3.7
+        },
+        {
+          "period": "2026-12-01",
+          "ratio": 1.89
+        }
+      ]
+    }
+  ],
+  "trend_summary": {
+    "primary_keyword": "야구배트",
+    "state": "최근 관심 보합",
+    "recent_3m_avg": 60.1,
+    "previous_3m_avg": 64.1,
+    "delta_pct": -6.2,
+    "latest_period": "2026-12-01",
+    "latest_keyword": "야구배트",
+    "latest_ratio": 56.0,
+    "peak_period": "2026-05-01",
+    "peak_ratio": 100.0,
+    "basis": "NAVER DataLab 통합검색 상대 검색 관심지수",
+    "calculation_note": "최근 3개월 평균과 직전 3개월 평균을 단순 비교한 수치이며 절대 검색량이 아닙니다."
+  },
+  "shopping_trend": [
+    {
+      "title": "야구배트",
+      "keywords": [
+        "야구배트"
+      ],
+      "data": [
+        {
+          "period": "2025-12-01",
+          "ratio": 88.65
+        },
+        {
+          "period": "2026-01-01",
+          "ratio": 53.25
+        },
+        {
+          "period": "2026-02-01",
+          "ratio": 46.49
+        },
+        {
+          "period": "2026-03-01",
+          "ratio": 53.16
+        },
+        {
+          "period": "2026-04-01",
+          "ratio": 79.05
+        },
+        {
+          "period": "2026-05-01",
+          "ratio": 100.0
+        },
+        {
+          "period": "2026-06-01",
+          "ratio": 74.67
+        },
+        {
+          "period": "2026-07-01",
+          "ratio": 54.37
+        },
+        {
+          "period": "2026-08-01",
+          "ratio": 54.62
+        },
+        {
+          "period": "2026-09-01",
+          "ratio": 72.47
+        },
+        {
+          "period": "2026-10-01",
+          "ratio": 56.04
+        },
+        {
+          "period": "2026-11-01",
+          "ratio": 53.42
+        },
+        {
+          "period": "2026-12-01",
+          "ratio": 53.2
+        }
+      ]
+    },
+    {
+      "title": "알로이 배트",
+      "keywords": [
+        "알로이배트"
+      ],
+      "data": [
+        {
+          "period": "2025-12-01",
+          "ratio": 13.03
+        },
+        {
+          "period": "2026-01-01",
+          "ratio": 6.37
+        },
+        {
+          "period": "2026-02-01",
+          "ratio": 7.74
+        },
+        {
+          "period": "2026-03-01",
+          "ratio": 10.45
+        },
+        {
+          "period": "2026-04-01",
+          "ratio": 15.96
+        },
+        {
+          "period": "2026-05-01",
+          "ratio": 18.15
+        },
+        {
+          "period": "2026-06-01",
+          "ratio": 14.92
+        },
+        {
+          "period": "2026-07-01",
+          "ratio": 10.54
+        },
+        {
+          "period": "2026-08-01",
+          "ratio": 15.23
+        },
+        {
+          "period": "2026-09-01",
+          "ratio": 13.72
+        },
+        {
+          "period": "2026-10-01",
+          "ratio": 14.54
+        },
+        {
+          "period": "2026-11-01",
+          "ratio": 6.41
+        },
+        {
+          "period": "2026-12-01",
+          "ratio": 6.06
+        }
+      ]
+    },
+    {
+      "title": "사회인야구 배트",
+      "keywords": [
+        "사회인야구배트"
+      ],
+      "data": [
+        {
+          "period": "2025-12-01",
+          "ratio": 4.13
+        },
+        {
+          "period": "2026-01-01",
+          "ratio": 4.39
+        },
+        {
+          "period": "2026-02-01",
+          "ratio": 5.68
+        },
+        {
+          "period": "2026-03-01",
+          "ratio": 7.7
+        },
+        {
+          "period": "2026-04-01",
+          "ratio": 10.45
+        },
+        {
+          "period": "2026-05-01",
+          "ratio": 8.13
+        },
+        {
+          "period": "2026-06-01",
+          "ratio": 9.76
+        },
+        {
+          "period": "2026-07-01",
+          "ratio": 4.77
+        },
+        {
+          "period": "2026-08-01",
+          "ratio": 4.77
+        },
+        {
+          "period": "2026-09-01",
+          "ratio": 7.57
+        },
+        {
+          "period": "2026-10-01",
+          "ratio": 4.0
+        },
+        {
+          "period": "2026-11-01",
+          "ratio": 4.22
+        },
+        {
+          "period": "2026-12-01",
+          "ratio": 2.45
+        }
+      ]
+    }
+  ],
   "shopping_summary": {
-    "top_age": {},
+    "primary_keyword": "야구배트",
+    "state": "최근 관심 감소",
+    "recent_3m_avg": 54.2,
+    "previous_3m_avg": 60.5,
+    "delta_pct": -10.4,
+    "latest_period": "2026-12-01",
+    "latest_keyword": "야구배트",
+    "latest_ratio": 53.2,
+    "peak_period": "2026-05-01",
+    "peak_ratio": 100.0,
+    "basis": "NAVER Shopping Insight 상대 검색 클릭지수",
+    "calculation_note": "최근 3개월 평균과 직전 3개월 평균을 단순 비교한 수치이며 실제 클릭수·구매량이 아닙니다.",
+    "top_age": {
+      "group": "40",
+      "label": "40대",
+      "index": 84.0,
+      "period_count": 4
+    },
     "top_gender": {
       "group": "m",
       "label": "남성",
@@ -18,7 +410,59 @@
       "period_count": 4
     }
   },
-  "shopping_age": {},
+  "shopping_age": {
+    "kind": "age",
+    "keyword": "야구배트",
+    "category_id": "50000007",
+    "category_name": "스포츠/레저",
+    "period_start": "2026-09-30",
+    "period_end": "2026-12-31",
+    "rows": [
+      {
+        "group": "40",
+        "label": "40대",
+        "index": 84.0,
+        "period_count": 4
+      },
+      {
+        "group": "50",
+        "label": "50대",
+        "index": 30.0,
+        "period_count": 4
+      },
+      {
+        "group": "10",
+        "label": "10대",
+        "index": 22.3,
+        "period_count": 4
+      },
+      {
+        "group": "30",
+        "label": "30대",
+        "index": 18.8,
+        "period_count": 4
+      },
+      {
+        "group": "20",
+        "label": "20대",
+        "index": 7.0,
+        "period_count": 4
+      },
+      {
+        "group": "60",
+        "label": "60대 이상",
+        "index": 5.9,
+        "period_count": 4
+      }
+    ],
+    "top": {
+      "group": "40",
+      "label": "40대",
+      "index": 84.0,
+      "period_count": 4
+    },
+    "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
+  },
   "shopping_gender": {
     "kind": "gender",
     "keyword": "야구배트",
@@ -58,7 +502,7 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87075,
+      "api_total": 87034,
       "items": [
         {
           "title": "대구 <b>야구</b> 관련 유물·기록물 공개 모집",
@@ -97,7 +541,7 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 1344,
+      "api_total": 1340,
       "items": [
         {
           "title": "[티조챗] 2026 청년들 왜 분노했나? '올공 사태'부터 '가짜 의혹' 한준호...",
@@ -138,47 +582,43 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15520,
+      "api_total": 15528,
       "items": [
         {
-          "title": "타격레슨 • 인천포수레슨 • 부천타격레슨 • 경기타격레슨｜스윙....",
-          "url": "https://blog.naver.com/sports0102/224538420012",
-          "naver_url": "https://blog.naver.com/sports0102/224538420012",
+          "title": "미쳤대도 여자<b>야구</b>! 대한민국 여자<b>야구</b> 선수들의 아름다운 도전 ⚾....",
+          "url": "https://blog.naver.com/soulfreej2h/224538820458",
+          "naver_url": "https://blog.naver.com/soulfreej2h/224538820458",
+          "pub_date": "20270101"
+        },
+        {
+          "title": "타격 폼이 매번 달라 답답할 때 스윙 궤적과 체중 이동부터 살펴보....",
+          "url": "https://blog.naver.com/qpgvmjpx/224538550372",
+          "naver_url": "https://blog.naver.com/qpgvmjpx/224538550372",
           "pub_date": "20261231"
         },
         {
-          "title": "타격 타이밍의 3단계 MOVE · LOOK · LAUNCH, 직구와 변화구에 대응하는 ....",
-          "url": "https://blog.naver.com/dltkdalsu/224538326225",
-          "naver_url": "https://blog.naver.com/dltkdalsu/224538326225",
+          "title": "골드 드림즈 내야글러브 김도영글러브 아시안게임 모델",
+          "url": "https://blog.naver.com/susanokorea/224538556274",
+          "naver_url": "https://blog.naver.com/susanokorea/224538556274",
           "pub_date": "20261231"
         },
         {
-          "title": "절체절명의 사람!",
-          "url": "https://blog.naver.com/yoonhaejoomp3/224538308434",
-          "naver_url": "https://blog.naver.com/yoonhaejoomp3/224538308434",
+          "title": "<b>사회인 야구</b><b>배트</b> 추천! 러펠스 스피어 고반발 <b>알로이 배트</b> 할인 가....",
+          "url": "https://blog.naver.com/greenc77/224538482639",
+          "naver_url": "https://blog.naver.com/greenc77/224538482639",
           "pub_date": "20261231"
         },
         {
-          "title": "18살 하현승은 되고, 34살 로렌젠은 안 된다? KBO의 묘한 온도 차",
-          "url": "https://blog.naver.com/freesine/224538098517",
-          "naver_url": "https://blog.naver.com/freesine/224538098517",
-          "pub_date": "20261231"
-        },
-        {
-          "title": "경산 놀거리 추천, 만 원으로 즐기는 실내 데이트 와니엘 배팅센터",
-          "url": "https://blog.naver.com/happypepe_/224538015995",
-          "naver_url": "https://blog.naver.com/happypepe_/224538015995",
+          "title": "초등 저학년 <b>야구</b> 취미반 고를 때 체험 수업 시간부터 따져봤어요 ....",
+          "url": "https://blog.naver.com/gdzu1v/224538417161",
+          "naver_url": "https://blog.naver.com/gdzu1v/224538417161",
           "pub_date": "20261231"
         }
       ]
     }
   ],
-  "errors": {
-    "trend": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/search-trend/v1/search",
-    "shopping_keywords": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/shopping/v1/category/keywords",
-    "shopping_age": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/shopping/v1/category/keyword/age"
-  },
-  "updated_at": 1798711211,
+  "errors": {},
+  "updated_at": 1798739177,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -187,7 +627,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798711211,
-  "shopping_updated_at": 1798711216,
-  "reference_updated_at": 1798711229
+  "trend_updated_at": 1798739177,
+  "shopping_updated_at": 1798739180,
+  "reference_updated_at": 1798739188
 }
