@@ -11,10 +11,43 @@
   "shopping_trend": [],
   "shopping_summary": {
     "top_age": {},
-    "top_gender": {}
+    "top_gender": {
+      "group": "m",
+      "label": "남성",
+      "index": 83.3,
+      "period_count": 4
+    }
   },
   "shopping_age": {},
-  "shopping_gender": {},
+  "shopping_gender": {
+    "kind": "gender",
+    "keyword": "야구배트",
+    "category_id": "50000007",
+    "category_name": "스포츠/레저",
+    "period_start": "2026-09-30",
+    "period_end": "2026-12-31",
+    "rows": [
+      {
+        "group": "m",
+        "label": "남성",
+        "index": 83.3,
+        "period_count": 4
+      },
+      {
+        "group": "f",
+        "label": "여성",
+        "index": 31.4,
+        "period_count": 4
+      }
+    ],
+    "top": {
+      "group": "m",
+      "label": "남성",
+      "index": 83.3,
+      "period_count": 4
+    },
+    "note": "최근 약 3개월 데이터를 월 단위로 조회해 그룹별 상대 클릭지수를 평균한 값입니다. 비중·실제 클릭수·구매율이 아닙니다."
+  },
   "shopping_category": {
     "id": "50000007",
     "name": "스포츠/레저"
@@ -25,8 +58,20 @@
       "kind": "news",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 87073,
+      "api_total": 87075,
       "items": [
+        {
+          "title": "대구 <b>야구</b> 관련 유물·기록물 공개 모집",
+          "url": "https://dgmbc.com/NewsArticle/881773",
+          "naver_url": "https://n.news.naver.com/mnews/article/657/0000059287?sid=103",
+          "pub_date": "Thu, 31 Dec 2026 17:02:00 +0900"
+        },
+        {
+          "title": "돌잡이 때 공 집은 조시아 박, 美 <b>야구</b>계가 주목…”꿈은 다저스 입단”...",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1760119",
+          "naver_url": "https://m.sports.naver.com/wbaseball/article/445/0000503322",
+          "pub_date": "Thu, 31 Dec 2026 14:26:00 +0900"
+        },
         {
           "title": "뛰어난 실력에 착한 마음까지...! 삼성 라이온즈 3루수 김영웅, 물금고...",
           "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553828645",
@@ -44,18 +89,6 @@
           "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089370",
           "naver_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089370",
           "pub_date": "Thu, 31 Dec 2026 09:08:00 +0900"
-        },
-        {
-          "title": "이렇게 따뜻한 선배 또 있을까…삼성 거포 김영웅 또 모교 후배들에 기...",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027794",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/477/0000646127",
-          "pub_date": "Thu, 31 Dec 2026 07:00:00 +0900"
-        },
-        {
-          "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜...",
-          "url": "https://www.starnewskorea.com/sports/2026/12/31/2026123000563284172",
-          "naver_url": "https://m.sports.naver.com/kbaseball/article/108/0003499083",
-          "pub_date": "Thu, 31 Dec 2026 04:49:00 +0900"
         }
       ]
     },
@@ -105,36 +138,36 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15516,
+      "api_total": 15520,
       "items": [
         {
-          "title": "고교 통산 30홈런 니시노 리키야, 6년 만에 <b>야구</b>복 벗고 역무원 됩니....",
-          "url": "https://blog.naver.com/baseball_24h/224537841917",
-          "naver_url": "https://blog.naver.com/baseball_24h/224537841917",
+          "title": "타격레슨 • 인천포수레슨 • 부천타격레슨 • 경기타격레슨｜스윙....",
+          "url": "https://blog.naver.com/sports0102/224538420012",
+          "naver_url": "https://blog.naver.com/sports0102/224538420012",
           "pub_date": "20261231"
         },
         {
-          "title": "인천 <b>야구</b>레슨｜힘을 빼라는데 어떻게 강한 공을 던질까? <b>야구</b>선수....",
-          "url": "https://blog.naver.com/k_taeng93/224509195861",
-          "naver_url": "https://blog.naver.com/k_taeng93/224509195861",
+          "title": "타격 타이밍의 3단계 MOVE · LOOK · LAUNCH, 직구와 변화구에 대응하는 ....",
+          "url": "https://blog.naver.com/dltkdalsu/224538326225",
+          "naver_url": "https://blog.naver.com/dltkdalsu/224538326225",
           "pub_date": "20261231"
         },
         {
-          "title": "대구 실내 <b>야구</b>장 무인 <b>야구</b>연습장 리틀라팍 키즈<b>야구</b>카페 추천",
-          "url": "https://blog.naver.com/lemon8363/224537266723",
-          "naver_url": "https://blog.naver.com/lemon8363/224537266723",
+          "title": "절체절명의 사람!",
+          "url": "https://blog.naver.com/yoonhaejoomp3/224538308434",
+          "naver_url": "https://blog.naver.com/yoonhaejoomp3/224538308434",
           "pub_date": "20261231"
         },
         {
-          "title": "태그업 베이스볼 <b>사회인야구</b> 주2회 등록하고 나서 달라진 연습 루틴",
-          "url": "https://blog.naver.com/scan_66252/224537559568",
-          "naver_url": "https://blog.naver.com/scan_66252/224537559568",
+          "title": "18살 하현승은 되고, 34살 로렌젠은 안 된다? KBO의 묘한 온도 차",
+          "url": "https://blog.naver.com/freesine/224538098517",
+          "naver_url": "https://blog.naver.com/freesine/224538098517",
           "pub_date": "20261231"
         },
         {
-          "title": "<b>야구</b> 레슨 선택, 실내 시스템 차이를 한눈에 정리하는 법",
-          "url": "https://blog.naver.com/tag_1383/224537549105",
-          "naver_url": "https://blog.naver.com/tag_1383/224537549105",
+          "title": "경산 놀거리 추천, 만 원으로 즐기는 실내 데이트 와니엘 배팅센터",
+          "url": "https://blog.naver.com/happypepe_/224538015995",
+          "naver_url": "https://blog.naver.com/happypepe_/224538015995",
           "pub_date": "20261231"
         }
       ]
@@ -143,10 +176,9 @@
   "errors": {
     "trend": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/search-trend/v1/search",
     "shopping_keywords": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/shopping/v1/category/keywords",
-    "shopping_age": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/shopping/v1/category/keyword/age",
-    "shopping_gender": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/shopping/v1/category/keyword/gender"
+    "shopping_age": "HTTPError: 400 Client Error: Bad Request for url: https://naverapihub.apigw.ntruss.com/shopping/v1/category/keyword/age"
   },
-  "updated_at": 1798685738,
+  "updated_at": 1798711211,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -155,7 +187,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798685738,
-  "shopping_updated_at": 1798685743,
-  "reference_updated_at": 1798685757
+  "trend_updated_at": 1798711211,
+  "shopping_updated_at": 1798711216,
+  "reference_updated_at": 1798711229
 }
