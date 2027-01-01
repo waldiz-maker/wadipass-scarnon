@@ -558,8 +558,14 @@
       "kind": "blog",
       "requested_display": 5,
       "returned_count": 5,
-      "api_total": 15536,
+      "api_total": 15537,
       "items": [
+        {
+          "title": "부산 <b>야구</b>용품점 그라운드K 부산 가족여행 추천 핫플",
+          "url": "https://blog.naver.com/agong3238/224539830939",
+          "naver_url": "https://blog.naver.com/agong3238/224539830939",
+          "pub_date": "20270101"
+        },
         {
           "title": "2027 시즌 <b>야구</b> <b>배트</b> 고르는 법 — 무게·길이·소재와 밸런스 기준 3....",
           "url": "https://blog.naver.com/ck2463/224539604104",
@@ -583,18 +589,12 @@
           "url": "https://blog.naver.com/souhohoho/224537259134",
           "naver_url": "https://blog.naver.com/souhohoho/224537259134",
           "pub_date": "20270101"
-        },
-        {
-          "title": "<b>배트</b> 궤적이 자꾸 흔들리는 학생 선수, 반복 실수를 찾는 순서를 서....",
-          "url": "https://blog.naver.com/tofebnmp/224539293848",
-          "naver_url": "https://blog.naver.com/tofebnmp/224539293848",
-          "pub_date": "20270101"
         }
       ]
     }
   ],
   "errors": {},
-  "updated_at": 1798804234,
+  "updated_at": 1798830993,
   "analysis_source": "NAVER DataLab Search Trend + Shopping Insight",
   "reference_source": "NAVER Search API",
   "usage_policy": {
@@ -603,7 +603,7 @@
     "not_used": "뉴스·블로그는 AI 요약·감성분석·재분류·설문 인사이트 결합에 사용하지 않음",
     "search_cache": "검색 API 결과는 서버에 저장·캐싱하지 않고 요청 시 직접 조회"
   },
-  "trend_updated_at": 1798804234,
-  "shopping_updated_at": 1798804236,
-  "reference_updated_at": 1798804242
+  "trend_updated_at": 1798830993,
+  "shopping_updated_at": 1798830995,
+  "reference_updated_at": 1798831001
 }
